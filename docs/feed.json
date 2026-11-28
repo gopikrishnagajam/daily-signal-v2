@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T10:26:24.427849Z",
+  "updatedAt": "2026-11-28T21:43:56.269907Z",
   "retentionHours": 48,
   "sections": [
     "immigration",
@@ -14,23 +14,153 @@
   ],
   "articles": [
     {
-      "id": "7479e0f80cfc2f0eb8fd",
-      "section": "world",
-      "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-      "excerpt": "A spokesman for Afhganistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T10:14:37Z",
+      "id": "a4f8767fa8a7fd544782",
+      "section": "football",
+      "title": "Thistle jump on fan train to Scottish Cup win after bus drama",
+      "excerpt": "Partick Thistle progress in the Scottish Cup despite having to take a late train to Elgin, while Clachnacuddin and Johnstone Burgh shock League 2 hosts.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c69w9ddpllzpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T21:26:24Z",
       "officialSource": false
     },
     {
-      "id": "6811ba22810e73a48586",
-      "section": "technology",
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "excerpt": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "id": "5eb801dfb14d8d07a0f0",
+      "section": "football",
+      "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+      "excerpt": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T21:26:08Z",
+      "officialSource": false
+    },
+    {
+      "id": "ba4b048866b0a864076b",
+      "section": "us",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "excerpt": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T09:10:32Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T21:24:22Z",
+      "officialSource": false
+    },
+    {
+      "id": "6c038ac21b9a4adfe50f",
+      "section": "immigration",
+      "title": "USCIS December 2026 Chart: Dates for Filing Apply to All - immigration-analytics.com",
+      "excerpt": "USCIS December 2026 Chart: Dates for Filing Apply to All immigration-analytics.com",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEo3RnFwVnQ4VXg3b0JwVHRyMllkZkZ6NDZ6UVpUY1pxVkpnck5CdWhRSXNpUmVBSlF3a0Q4U0tuQTNmNzgwZE9UNkItektYSXVYMkxYbDdxZDZIaGVlRFJBb2l2V3pfOUQ0Zk0wbnlxZzI0NEhzc1M0ZlBhYXlvRlhJZUk?oc=5",
+      "publishedAt": "2026-11-28T21:11:43Z",
+      "officialSource": false
+    },
+    {
+      "id": "0e219edae317fad22bc7",
+      "section": "football",
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "excerpt": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T20:00:15Z",
+      "officialSource": false
+    },
+    {
+      "id": "7453e682b6b70412c374",
+      "section": "football",
+      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
+      "excerpt": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T20:00:12Z",
+      "officialSource": false
+    },
+    {
+      "id": "3086e8cfd7af7495a8c1",
+      "section": "football",
+      "title": "Ipswich and Villa extend winless runs with draw",
+      "excerpt": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T20:00:03Z",
+      "officialSource": false
+    },
+    {
+      "id": "a80957ec15565562a810",
+      "section": "football",
+      "title": "Lens striker Sima scores five goals in 38 minutes",
+      "excerpt": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T19:56:58Z",
+      "officialSource": false
+    },
+    {
+      "id": "9f74dc15fd75ee20919b",
+      "section": "us",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "excerpt": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T19:54:16Z",
+      "officialSource": false
+    },
+    {
+      "id": "71e54e742b892a9af9aa",
+      "section": "football",
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "excerpt": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T19:39:15Z",
+      "officialSource": false
+    },
+    {
+      "id": "db3b779fde287978a710",
+      "section": "football",
+      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "excerpt": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T19:36:59Z",
+      "officialSource": false
+    },
+    {
+      "id": "a6b0b22806e3c4d56d8b",
+      "section": "f1",
+      "title": "Russell beats champion Antonelli to Qatar pole",
+      "excerpt": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T19:17:57Z",
+      "officialSource": false
+    },
+    {
+      "id": "88acb6a803127d102850",
+      "section": "immigration",
+      "title": "F1 Qatar Grand Prix: Full qualifying results - Crash.net",
+      "excerpt": "F1 Qatar Grand Prix: Full qualifying results Crash.net",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTdMNjBmbnZkVGF5SUZmdUZXTnZtMGZ0ei12VzQyMllwaFp5dFd3UjNHa1R3S0hncVN1VXNsNGl2ci04Mlp1X24wbVJVYm5WaUsxbGR5bmRLUUxNVW1HbjRwc3JSS0t4c1M1V0F2V0dUd08yaW4tamM3Tm90empJRzNpdURRd1RSTEl2elZiYw?oc=5",
+      "publishedAt": "2026-11-28T19:12:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "5f45b317119a8a257c9b",
+      "section": "football",
+      "title": "From jeers to European dreams - how Farke transformed Leeds",
+      "excerpt": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T18:51:44Z",
+      "officialSource": false
+    },
+    {
+      "id": "aec4837d1cb095429364",
+      "section": "immigration",
+      "title": "For the first time, USCIS denied more EB-1A Einstein Visa petitions than it approved - Latin Times",
+      "excerpt": "For the first time, USCIS denied more EB-1A Einstein Visa petitions than it approved Latin Times",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU2FYUU53Smd4ZzEwVzdGcC1EZ0NNS3llc2J5dG4zUTBzZThGM2FaZDNsQ0tVRzZxaFpTMzI1V1BnSXNtMHNveHQ4czFLOWVYb29vVkV0dmJkQzB4X0JoMjNBaDZNY0JBblcxVmR5cnhZcE4tZjQ2c2Q1M3JkYUcxVlFUb1RyV1JzeGZKcDhobw?oc=5",
+      "publishedAt": "2026-11-28T18:13:25Z",
       "officialSource": false
     },
     {
@@ -40,7 +170,157 @@
       "excerpt": "F1: Lawson cracks top 10 in practice after disrupted start in Qatar 1News",
       "source": "Google News (aggregator)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1phS1ZkTmhMUWFMa1hXTXdUZ0ZKYUNGZUpCckVjb21hVmtXNEVORzU1cTBvWHNuTzdBemRmVzVMOVNETWRkN19CTnEwSk8tOUd2UnVneWg2R1pEMjA5ZlBsS2s5cVlaWldBZ1U0UzF1UHB1M1VkYkZkbm5PX2NWQnVITm5Za1VGMkd0VjMwOHJaR3haazdKdGNibzRNRzluRURZdw?oc=5",
-      "publishedAt": "2026-11-28T08:51:42Z",
+      "publishedAt": "2026-11-28T18:11:01Z",
+      "officialSource": false
+    },
+    {
+      "id": "7642d2da0cab337b31a9",
+      "section": "world",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "excerpt": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T18:01:05Z",
+      "officialSource": false
+    },
+    {
+      "id": "b1a65ab0bc04bd3b7b31",
+      "section": "immigration",
+      "title": "F1-Liam Lawson-2026-Qatar Grand Prix-FP2 - Auto Action",
+      "excerpt": "F1-Liam Lawson-2026-Qatar Grand Prix-FP2 Auto Action",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEc1RHVJZm1lTGsySzdXbGdrNi1zT1FiNzJRNGdHZWlTUUZram1DdVpiaDB2cGMwUzdyZ3B2RThia25XMGFjeUYyS3QtS0V5dFdDSld6UUdQSzdOS29NUHpwRkRyUnV6dU9FdHByYTBVc0F1cDcxaTc1TUVPOUJjQ2RJZk5WY3FpOWVMT3FBUTdmczY0ZlYxU2pDRGFHZU50MTB1VjF3MA?oc=5",
+      "publishedAt": "2026-11-28T17:54:49Z",
+      "officialSource": false
+    },
+    {
+      "id": "a9c0e0a4990e7d395cd0",
+      "section": "football",
+      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+      "excerpt": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T17:49:50Z",
+      "officialSource": false
+    },
+    {
+      "id": "0954037754d279c1d782",
+      "section": "football",
+      "title": "Lampard credits high-flying Leeds after 3-0 loss",
+      "excerpt": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T17:45:10Z",
+      "officialSource": false
+    },
+    {
+      "id": "7be1c460844979331ba6",
+      "section": "football",
+      "title": "Difficult to be positive after Brentford loss - Pochettino",
+      "excerpt": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T17:42:12Z",
+      "officialSource": false
+    },
+    {
+      "id": "ac8078117abe817e9e8b",
+      "section": "immigration",
+      "title": "F1 Qatar Grand Prix: Full final practice results - Crash.net",
+      "excerpt": "F1 Qatar Grand Prix: Full final practice results Crash.net",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHFDU3RHdHdQaTVkUHRMXzdiRGEyeWYtZ1N3M2xfN3RiVWQ5SEpqMmQ4SU1CTHlkekItbFY4NGVPYjRsQVRmTXpaSEtnTFZXay1NSzBHYUx1bk1zaFM3Tmp0M003dm81VjdzcGdMOUktaHJ0RWVvbW9XekdnWC1nMVFRUVZuSXE1Z3pSSm9EMkY5UU1v?oc=5",
+      "publishedAt": "2026-11-28T16:59:47Z",
+      "officialSource": false
+    },
+    {
+      "id": "f4acbbbda738b3bd5f84",
+      "section": "world",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "excerpt": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T16:53:20Z",
+      "officialSource": false
+    },
+    {
+      "id": "776f6dea0328e2d7c613",
+      "section": "world",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "excerpt": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T16:18:58Z",
+      "officialSource": false
+    },
+    {
+      "id": "6811ba22810e73a48586",
+      "section": "technology",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "excerpt": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T16:01:09Z",
+      "officialSource": false
+    },
+    {
+      "id": "05d3d6b643ea002f76f4",
+      "section": "immigration",
+      "title": "US OPT for Nigerian F-1 students: $470 fee, $70,000 plan - TheRadar",
+      "excerpt": "US OPT for Nigerian F-1 students: $470 fee, $70,000 plan TheRadar",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNTNMV1VES056TElNWmFCZ3FZcjNaa0xJeFFURFBsRG1Pc1ZETU9kQUUxTjM0a0ZVRXg3MHljUkNrR2lQMlVQOU9OUy1KU2w1Q21wNFp2eEhPdlNOMWYwNkJRZHZNMzVEVXh5T0J2YjBQV0NJVVBtY21aUm1ObVBPb3NMU01aSkVQNmYtY0tMZmRZYWZkWDdOQ1FoNkpTZDlmRWJ5VUIxYzU2ajVGT1Jmdl9fekx6cGpZMmR2MTRET2I4bkZlNEtFMlVKOF8?oc=5",
+      "publishedAt": "2026-11-28T14:45:01Z",
+      "officialSource": false
+    },
+    {
+      "id": "7479e0f80cfc2f0eb8fd",
+      "section": "world",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "excerpt": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T14:10:01Z",
+      "officialSource": false
+    },
+    {
+      "id": "abea36543caa503afae7",
+      "section": "technology",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "excerpt": "Kindles are getting costlier faster than they're getting better.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "publishedAt": "2026-11-28T12:00:20Z",
+      "officialSource": false
+    },
+    {
+      "id": "bf8691a50f1bccbd0cdf",
+      "section": "immigration",
+      "title": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him - Formula 1",
+      "excerpt": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him Formula 1",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1MS2RQbHE2cmdBdWw4a2E1SngyOG9pX1NJaGYyOU82bXBFQ0t5SjdhLXVza3BhOEp0TUhxTFN6cWFPQ0lxeHdmRm9vM0w0RG5UTU1CMi1OVHJfMzIyQUdyOHQwMWdWV2RUYVRwQVhrVUtTcHhvTXRqNUh6YmExeEtXVDdFa0NNeGZoZHdiU2VDaEdFdF90WVZQeUhGdVo0alpsVEo4VFBJVk95RnBhSGJ6RmI1cE9aeG5PYUtwb0swUzhJb2FQYWhlSk5qbTNkYmdVU1hLRHY?oc=5",
+      "publishedAt": "2026-11-28T11:49:13Z",
+      "officialSource": false
+    },
+    {
+      "id": "3953d8b93f75f4995324",
+      "section": "world",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "excerpt": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T11:35:34Z",
+      "officialSource": false
+    },
+    {
+      "id": "f3d70f2740f257b6e480",
+      "section": "world",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "excerpt": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T10:34:58Z",
       "officialSource": false
     },
     {
@@ -54,33 +334,13 @@
       "officialSource": false
     },
     {
-      "id": "6d2710055a350b3aad71",
-      "section": "football",
-      "title": "Sheffield United scout Hearts' McPake - gossip",
-      "excerpt": "Hearts winger linked with Sheffield United as former St Johnstone chairman reveals 49ers approach.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq143gn0gd80o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T08:36:34Z",
-      "officialSource": false
-    },
-    {
       "id": "7e73302997cbf8af5d5e",
       "section": "immigration",
       "title": "UK rejects 84% of Nigerian student visa applicants in six months - Business News Nigeria",
       "excerpt": "UK rejects 84% of Nigerian student visa applicants in six months Business News Nigeria",
       "source": "Google News (aggregator)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDlRZk84YkZoMkhRTkwtWFg2NGd4dTUzcWVzRmVQZ3c4eTdLMlgycm50ckVQblFRaDN4TjA2UUdKWThaQUFjTkxXUGFLdHRoTHh2S3p4NzZWTnBmdkZBTDZiLUNLM185NDBFM1RGMGJVZnpqY1EzLXZIOWVnaFF1VWZiZ0tpMVF4elZTUWFHZnZ1ZUNfbUhZYWFQWE1yYjJiREE?oc=5",
-      "publishedAt": "2026-11-28T08:19:31Z",
-      "officialSource": false
-    },
-    {
-      "id": "6dffe336eec04f659ff1",
-      "section": "football",
-      "title": "Ranking the Premier League's ultimate free-kick specialists",
-      "excerpt": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T08:14:24Z",
+      "publishedAt": "2026-11-28T08:37:30Z",
       "officialSource": false
     },
     {
@@ -104,63 +364,13 @@
       "officialSource": false
     },
     {
-      "id": "b6d2b0f00875e84e75cd",
-      "section": "football",
-      "title": "I watched every Brighton game at Dortmund - Gross",
-      "excerpt": "Brighton's Pascal Gross shares why he returned after getting his move to Borussia Dortmund.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T07:29:50Z",
-      "officialSource": false
-    },
-    {
-      "id": "01aac0ae82cbf84c4f32",
-      "section": "football",
-      "title": "How dad's embarrassment was making of Gross at Brighton",
-      "excerpt": "Pascal Gross says his dad 'embarrassment' at him looking for free-kicks played an important part in him becoming the player he is today at Brighton.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3egnw0y0d0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T07:25:04Z",
-      "officialSource": false
-    },
-    {
-      "id": "d40640e53f0e4e0c2a56",
-      "section": "football",
-      "title": "Who am I? Plus today's other quizzes",
-      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c35y1kgn2l90o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T07:04:56Z",
-      "officialSource": false
-    },
-    {
-      "id": "d7d56b9228790462371c",
-      "section": "football",
-      "title": "'It doesn't come from me' - Eckert irked by Southampton's jibes at Boro",
-      "excerpt": "Southampton head coach Tonda Eckert stresses that taunts from the club aimed at Championship opponents Middlesbrough do not come from him.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0xrk2gwno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T06:54:09Z",
-      "officialSource": false
-    },
-    {
-      "id": "f3d70f2740f257b6e480",
-      "section": "world",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "excerpt": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T06:52:05Z",
-      "officialSource": false
-    },
-    {
-      "id": "62f919b2ee85f773fc26",
-      "section": "football",
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "excerpt": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T06:30:34Z",
+      "id": "15f9bc36763793777033",
+      "section": "immigration",
+      "title": "Destination Las Vegas: An F1 fan’s guide - Formula 1",
+      "excerpt": "Destination Las Vegas: An F1 fan’s guide Formula 1",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN09RSTAxVXFzZjlJVUdzaFdMNm9DUVhqVVV3OEhrZEZfengzOFJOdzVZandtU3lyUDh3UXlYaEN5c3pCZF94N2lQTnpHbjRYS2RhWkxUZmJGelRRd2NZbDhkSUgteWRScTRyS29GNmpRb2dGbnN1R0JoZlZWSkNNM3ZrM1p3T0lrZV9mTkFtcU1VV2ZtNUdzeDgxb2ZsVXR1TnBneFNR?oc=5",
+      "publishedAt": "2026-11-28T07:26:50Z",
       "officialSource": false
     },
     {
@@ -184,26 +394,6 @@
       "officialSource": false
     },
     {
-      "id": "ff46917c669c336101fe",
-      "section": "immigration",
-      "title": "Do student visa fees in Australia go up today? Yes: a $1,500 onshore charge applies from 28 November - Nacionale",
-      "excerpt": "Do student visa fees in Australia go up today? Yes: a $1,500 onshore charge applies from 28 November Nacionale",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRk5lWGdEeENYQTZid0NpV3VXMUh1bE03aVlaU2F5OFRlWjZSd0VBMmhTMjJwYmlRTlA4Q2E3U3ZzNDMyQ3V4VzFXbTdvUWg0bkFoeThuRm5fbDhoRjFoNDZiLW12SWVaN2h4LXlxZ0tHLU03ekhOa0VzbUVIRDBIV2owZ2Rxb0FGTzg1dldDSWw4NFRRY0s1NFpSM3hSczVoaS1iLTNTd1pJczNaX0E?oc=5",
-      "publishedAt": "2026-11-28T03:25:59Z",
-      "officialSource": false
-    },
-    {
-      "id": "e562aa81769ed35e991b",
-      "section": "immigration",
-      "title": "9 top countries by international student population (2026) - Study International",
-      "excerpt": "9 top countries by international student population (2026) Study International",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fU3Y1d05fQThkQm5lbmFZX1R0LThHSXNOZ0Y4VU5oZk40WklqRlo0LVl4bXAwYkNFWFVHTmZpOFN5NU1uWGJrdmVSbWlEX1hiWWFfNGR0QVVKeHlDazByV0x1OWJLdGxZaWpiU0xUQmkwN2JJSGZsNw?oc=5",
-      "publishedAt": "2026-11-28T02:56:10Z",
-      "officialSource": false
-    },
-    {
       "id": "a38c1440c2b10cd04c72",
       "section": "us",
       "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
@@ -216,7 +406,7 @@
     {
       "id": "8a5b657587cfb2814570",
       "section": "us",
-      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport in 'tense' moment",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
       "excerpt": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
@@ -264,16 +454,6 @@
       "officialSource": false
     },
     {
-      "id": "62b7abc998b2f45dbff8",
-      "section": "immigration",
-      "title": "UK rejects 84% of Nigerian student visa interviewees - Punch Newspapers",
-      "excerpt": "UK rejects 84% of Nigerian student visa interviewees Punch Newspapers",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GQ3ZPOXZWYmx4cnlBSHE0d1duM2dnVGRtdk1sSEZsNDRhOVM1bVlPYWlVSzhyemVZSkJJRjNLdS1mRE1OQWhuMFFKY0RMZ3dwczY2M3IzWG5fYU52MFFGQUQtT194LWM4QThQR2ppVXZZZVdGVXpoVg?oc=5",
-      "publishedAt": "2026-11-28T00:50:57Z",
-      "officialSource": false
-    },
-    {
       "id": "d78f8d306811d4ce8ea8",
       "section": "india",
       "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
@@ -284,19 +464,19 @@
       "officialSource": false
     },
     {
-      "id": "776f6dea0328e2d7c613",
-      "section": "world",
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-      "excerpt": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T00:05:17Z",
+      "id": "47b4a478bbfe5f4211c6",
+      "section": "cricket",
+      "title": "Sixers beat Thunder in Sydney derby - WBBL scorecard",
+      "excerpt": "Latest scorecard from the Women's Big Bash League match between Sydney Thunder and Sydney Sixers at Sydney's Drummoyne Oval.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242452?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T00:00:00Z",
       "officialSource": false
     },
     {
       "id": "7bba31b87449765351b5",
       "section": "cricket",
-      "title": "Melbourne Renegades v Melbourne Stars - WBBL scorecard",
+      "title": "Renegades into finals after beating Stars - WBBL scorecard",
       "excerpt": "Latest scorecard from the Women's Big Bash League match between Melbourne Renegades and Melbourne Stars at Melbourne's Junction Oval.",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242451?at_medium=RSS&at_campaign=rss",
@@ -314,16 +494,6 @@
       "officialSource": false
     },
     {
-      "id": "b1e63cc26874e965ef22",
-      "section": "football",
-      "title": "Wilshere v Ramsey - Arsenal legends treading similar managerial paths",
-      "excerpt": "Eighteen years after making their Premier League debuts two minutes apart, Jack Wilshere and Aaron Ramsey meet as managers.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm1dvn9w1px4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T22:58:49Z",
-      "officialSource": false
-    },
-    {
       "id": "367e76b9ac73faa8af13",
       "section": "cricket",
       "title": "Australia drop Lyon for New Zealand Tests",
@@ -334,66 +504,6 @@
       "officialSource": false
     },
     {
-      "id": "f5f102b5f972051c71ff",
-      "section": "football",
-      "title": "Ayr beat Largs to book place in Scottish Cup fourth round",
-      "excerpt": "Watch the goals from Ayr United's Scottish Cup win over Largs Thistle.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm62pw2e18dwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T22:57:03Z",
-      "officialSource": false
-    },
-    {
-      "id": "a919b28d7bc47c6cffe1",
-      "section": "immigration",
-      "title": "Why Lawson and Lindblad Were Sprinting After F1 Drivers’ Meet at Qatar GP - MotorBiscuit",
-      "excerpt": "Why Lawson and Lindblad Were Sprinting After F1 Drivers’ Meet at Qatar GP MotorBiscuit",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEt1RmpTU1dJdlNnY1NLVXRKME1lZ1RBT2tJNjI0ZmdfVEJFeG9Qdm85bkNoal81Tko2dTRNY2t1X1ZxTjg5NFRnOUM0dkdRZEp1emR4MUxWR0V5NzZBUkdDY0JFWDhyWWFpRXdWWFZIRFA0cEM5d1NNNzV0b0pqeVlVNi1jTVJmMnE1NWUxekJVQ0FfdF9ETTM0WFFrVk9EQUNnZw?oc=5",
-      "publishedAt": "2026-11-27T22:51:10Z",
-      "officialSource": false
-    },
-    {
-      "id": "279e81f3bcf0e761b22d",
-      "section": "football",
-      "title": "Glasner praises 'smart' Igor Jesus after Chelsea win",
-      "excerpt": "Nottingham Forest head coach Oliver Glasnerpraises the perfomance of striker Igor Thiago impressive 3-2 home win against a struggling Chelsea in the Premier League.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T22:47:57Z",
-      "officialSource": false
-    },
-    {
-      "id": "0d0c902a9b343e8bd8db",
-      "section": "football",
-      "title": "Chelsea must stick together in 'difficult moment' - Alonso",
-      "excerpt": "Chelsea manager Xabi Alonso's calls for togetherness after his side fall to a third defeat in a row against a Nottingham Forest side that has struggled for form this season in the Premier League.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T22:45:22Z",
-      "officialSource": false
-    },
-    {
-      "id": "266e4f3520e7a458ffb2",
-      "section": "football",
-      "title": "Bremen fight back to earn draw in six-goal thriller",
-      "excerpt": "Bundesliga bottom side Borussia M'gladbach miss out on a much needed three points after surrendering a 3-1 lead at Werder Bremen.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T22:37:16Z",
-      "officialSource": false
-    },
-    {
-      "id": "2e47fda2da5cb5d761cc",
-      "section": "immigration",
-      "title": "Australia Adds 1500 Dollar Charge to Onshore Student Visas - www.suaralandak.co.id",
-      "excerpt": "Australia Adds 1500 Dollar Charge to Onshore Student Visas www.suaralandak.co.id",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pTlp0MERYUlB3NXVLV2tsQmJiTi1sTVhlUmttdS1xcXB4RjB6NTNYT2QtTHlzZVFHamE3bGoxWVZVUkExY3lsWHZfM1JlaTZHUTRicGtfRmVoaFVTSXBZd3BYbHFGZWxTa1lxdGVUVQ?oc=5",
-      "publishedAt": "2026-11-27T22:05:00Z",
-      "officialSource": false
-    },
-    {
       "id": "65e067513a05324abc88",
       "section": "world",
       "title": "Spanish PM and rivals rally supporters in final pitch for votes",
@@ -401,16 +511,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-27T21:55:53Z",
-      "officialSource": false
-    },
-    {
-      "id": "1bc3f2e2255b4e741e68",
-      "section": "world",
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "excerpt": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T20:34:45Z",
       "officialSource": false
     },
     {
@@ -434,16 +534,6 @@
       "officialSource": false
     },
     {
-      "id": "2c7326f40f05fd7e9924",
-      "section": "immigration",
-      "title": "2026 F1 Qatar Grand Prix: Friday practice results - Crash.net",
-      "excerpt": "2026 F1 Qatar Grand Prix: Friday practice results Crash.net",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUXplX3lZYVJUTFdXMHJlMXk2bzdubFNGRDF4Uk9EdmVLZ2lpOENOc2VjNFUyRG1ua3RvWnRfOFpDOGt3Z0QyOUlMR3NJLWUyTHBNWHlvRV8xSFdFUnhPZXNBNEZEajMyZ2RwTkw1OWlYV01UTTItUXYxZlFvdmFRZFctQ3piUlR2cGFFdV9YV252czNZd0E?oc=5",
-      "publishedAt": "2026-11-27T19:31:05Z",
-      "officialSource": false
-    },
-    {
       "id": "c1f9caa1a9bcd826955e",
       "section": "f1",
       "title": "How to follow Qatar Grand Prix on the BBC",
@@ -451,46 +541,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/cjzx912pyekdo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-27T19:05:27Z",
-      "officialSource": false
-    },
-    {
-      "id": "1eab93bf7e54c93e2ea5",
-      "section": "world",
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "excerpt": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T18:42:50Z",
-      "officialSource": false
-    },
-    {
-      "id": "5a51a344dea3d980ed2a",
-      "section": "immigration",
-      "title": "UK: student visa grants down by almost 100,000 in a year - StudyTravel Network",
-      "excerpt": "UK: student visa grants down by almost 100,000 in a year StudyTravel Network",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KRjhQUjdhQ19ZSUhZQTQ1a2JRdk15d0x0VUtkZENTeUpWVnNEd2djaHVRaHIxYkxERWtISUl4bFhZUzFUeDExbmRrV1p5T1RMTm1VZ19USmEyZGo4dFE?oc=5",
-      "publishedAt": "2026-11-27T18:39:24Z",
-      "officialSource": false
-    },
-    {
-      "id": "fb2a8910d0f62412c0e0",
-      "section": "immigration",
-      "title": "SAP Job Cuts: H-1B and L-1 Workers Face a Grace Period in Flux - immigration-analytics.com",
-      "excerpt": "SAP Job Cuts: H-1B and L-1 Workers Face a Grace Period in Flux immigration-analytics.com",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UUFKQkd6UWkxR29PSnY3emtwcGRhWVpGUlR2bl9NNjJpVUlPRE9WX1BZeGFIeWo1dEVwQmtNTEZIUTFLeElyTUVVUlJPSk5sRUFLdXpEMzc0ZlRRQzNnRTI3WjkyYTl3UmIxclduMkhPXzF6MXc?oc=5",
-      "publishedAt": "2026-11-27T18:36:25Z",
-      "officialSource": false
-    },
-    {
-      "id": "2eccc11da40e85e306dc",
-      "section": "world",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "excerpt": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T18:00:40Z",
       "officialSource": false
     },
     {
@@ -611,56 +661,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-27T08:13:43Z",
-      "officialSource": false
-    },
-    {
-      "id": "bbfb1d37f2fb5fdab208",
-      "section": "technology",
-      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-      "excerpt": "There’s just one thing we still don’t know: How much will they cost?",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-      "publishedAt": "2026-11-27T08:00:53Z",
-      "officialSource": false
-    },
-    {
-      "id": "e9fd551f5436e119275d",
-      "section": "cricket",
-      "title": "Australia's sandpapergate probe to also include 2017-18 Ashes",
-      "excerpt": "Cricket Australia's fresh independent probe into the sandpapergate scandal has been widened to include the 2017-18 Ashes series against England.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T07:47:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "9b174b6e98d0e13f5f41",
-      "section": "india",
-      "title": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-      "excerpt": "The ousted prime minister's December homecoming plan deepens Dhaka-Delhi tensions and risks fresh unrest.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T00:47:43Z",
-      "officialSource": false
-    },
-    {
-      "id": "3c01055c44d74eefc54e",
-      "section": "technology",
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "excerpt": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T00:02:19Z",
-      "officialSource": false
-    },
-    {
-      "id": "65c976f6d24c32168160",
-      "section": "cricket",
-      "title": "Scorchers beat Hurricanes to seal top two spot - WBBL scorecard",
-      "excerpt": "Latest scorecard from the Women's Big Bash League match between Perth Scorchers and Hobart Hurricanes at the Waca in Perth.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242450?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-27T00:00:00Z",
       "officialSource": false
     }
   ]
