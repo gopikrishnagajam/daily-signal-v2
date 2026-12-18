@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T19:00:03.897713Z",
+  "updatedAt": "2026-12-18T08:14:09.623534Z",
   "retentionHours": 48,
   "sections": [
     "immigration",
@@ -14,6 +14,476 @@
   ],
   "articles": [
     {
+      "id": "8bad122665bb7e4e29e8",
+      "section": "football",
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "excerpt": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:02:40Z",
+      "officialSource": false
+    },
+    {
+      "id": "f2746c1d69407faea28c",
+      "section": "football",
+      "title": "Listen: Managerial drama, title dreams and Christmas villains",
+      "excerpt": "Dundee's manager hunt, Motherwell's struggles and do Hearts have title ambitions?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pty0jr?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "672df9c15a5fde109c04",
+      "section": "football",
+      "title": "Vignal eyes Dundee head coach job - gossip",
+      "excerpt": "Gregory Vignal wants to be Dundee head coach, while Neil Lennon would never rule out another Celtic return as Aalborg are linked with St Mirren's Eseosa Sule.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6wy448mk79wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T07:28:42Z",
+      "officialSource": false
+    },
+    {
+      "id": "21171e79b9dacaedf450",
+      "section": "immigration",
+      "title": "US senators introduce bill to permanently protect OPT programme, allow F-1 international students to pursu - The Economic Times",
+      "excerpt": "US senators introduce bill to permanently protect OPT programme, allow F-1 international students to pursu The Economic Times",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQckgwTmpOTVpaM0FiUl9LaC1faVpibFVxRTFQSVQ3cFJYZXhMT2RoN01BdFNERnBTdjU1Z3FSdmF5eVFqMU5mWUxva2ZEQk9ZRmRJamo2alIyTWxsNFFURllZSU9qZHl1YnZzXy1oMXlzUFRnT205TTQ4dzduVGQyZ19pNUJZS1pnSWNIM3NZSTlid1RCckJQbGpPR2lWMmE5RlBLQVNGdElfSmh2TU5ERVpaWVNkS2swSlJENERidy1uQk9xZ2RiMVFFRTVLbEc4RzlhWDN4aXpmUUNjbXpKeEM4di1Ta3lXa0hXOU5zLUZkS2w3R1c5RlJDbGNfTm9TZDJLeE1mMHBBQjRael8zck1yY1B5YnVKcDJwWE1SdnpCbkxlUkh1cTZsSkQ2X0pGc1dF0gG4AkFVX3lxTFBoQ3NqbXVNelFrVTZaMmZ3VE5vY3BTYzJCT3FxVDhJSWQ3RUlNTlZraGtLZ1JfaDZmUGhCeEctRFoyQktfRm5Qak9Cb0M1ajd3YkpOeGJkZ3hWSDNUbDBFb2luOV82anVJUjlGZHlCM3BUclR1QUhpbndlM05xeWNRY242bEdvTThVa0xSZU10UHZSTjhzdkNqWmREWFRXeWhURUdBN1RhZjl1TEtGT3BaMUlrUVY4TUVWcFhkRURDMVFaSVZLbUV0bG5CYzMyZVdXdWhiaGdSUlZZTlhhRFpOQURSa2ZKYjdNcmFwbVQzZEtOcS1RajFOUktEUl9JdUNrMlJROG9PNnVZU3pfeXdSUnJ2cWYyc1pnVkUxeGh4dGpvSDJIdlFWNTNESTZkdUxzZmNzRUtTeg?oc=5",
+      "publishedAt": "2026-12-18T07:11:39Z",
+      "officialSource": false
+    },
+    {
+      "id": "7417400513e4cb139055",
+      "section": "football",
+      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "excerpt": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T07:11:21Z",
+      "officialSource": false
+    },
+    {
+      "id": "7a8779ea8c0c15ab8806",
+      "section": "world",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "excerpt": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T07:06:04Z",
+      "officialSource": false
+    },
+    {
+      "id": "fc55831806b10546185c",
+      "section": "world",
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "excerpt": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T07:05:36Z",
+      "officialSource": false
+    },
+    {
+      "id": "e4c2fe89643d774655af",
+      "section": "football",
+      "title": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T06:31:14Z",
+      "officialSource": false
+    },
+    {
+      "id": "5d8110eb137dd871c9ab",
+      "section": "immigration",
+      "title": "US draft registry law exempts F-1, H-1B holders - New India Abroad",
+      "excerpt": "US draft registry law exempts F-1, H-1B holders New India Abroad",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGJtdFhmYkhreklRMHRyMVl6aGc5cHJiSjdWOWJpQUE4djc2NWd0UzNwZnVKZmEtbVJ3dWRhbUVrNlJZV05xUmZSY0xBNEhZUTdncnB1a3dZbGlkNDVrVGl6cUNKUFR6aXhxbUJSMDZDV2czbVNfR2Itb0xyODE3NUt5VG5VZGVJWEhLQXo3aUt2YmN3R19Ia2hET0VfUQ?oc=5",
+      "publishedAt": "2026-12-18T06:25:01Z",
+      "officialSource": false
+    },
+    {
+      "id": "7495752812ade5bef1c1",
+      "section": "india",
+      "title": "India mine blast toll rises to 42 as search for missing workers continues",
+      "excerpt": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T06:13:25Z",
+      "officialSource": false
+    },
+    {
+      "id": "508f3837201433207565",
+      "section": "immigration",
+      "title": "US automatic draft registration exempts Indian F-1 students, H-1B workers - National Herald",
+      "excerpt": "US automatic draft registration exempts Indian F-1 students, H-1B workers National Herald",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVJ2cnlqaG52MGkzVWF0QS04RjVfeHkyYVNDV2RYT3k4MlppM2JNTS14TVlXS0FxMEp3ZXpkNTRRaGFzb0RTekljV0FxaVZsT3k4M0FFQ2Y2Q3NiNmRUUUl6dmwtV2dXVGNUSDNlRFpnZTJnYnowODFNcTh3anVTZ2xCZWJDOGxoalNRZHNDNEVQNlFvUUhSbnJIeS12cXJlYjVFSjJOQU01RnkxSTQ4S0hORmhCaW1CTVJDUnFOMNIBzAFBVV95cUxPUnhuTDRRZDAwVTJmNWg5N1ptSUZUTUxmeDUwM24wbFNxcU9VT0l3cE1qaXJvZGpuWEU5R2wwRDhHbHgyLWk2QkU4VmZ6YUtYOGhJNVI3ekNNV0lobkRkaUh0M2JxM1FZVG9QNGJIY0wwcFBVTWdsc0U5dVFWVjI2SzR3NUlnUHpOMVgyVThkd21SSXdWYU1uWUhjNTYtcVJTRF95YzNOR00wMVpRVHIteEk0dm1uZEVKTGNPcmp0M0NBejZHcGwxWDhVZEE?oc=5",
+      "publishedAt": "2026-12-18T05:58:16Z",
+      "officialSource": false
+    },
+    {
+      "id": "fc4eec59049231af98b6",
+      "section": "us",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "excerpt": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T05:44:39Z",
+      "officialSource": false
+    },
+    {
+      "id": "f6bc93b1c7dd09713bf0",
+      "section": "immigration",
+      "title": "How Lindblad’s start to life in F1 has unfolded – in his own words - Formula 1",
+      "excerpt": "How Lindblad’s start to life in F1 has unfolded – in his own words Formula 1",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTTdEUU9pZ3hNVUNiQ1FsT1Vqem9vOTlzTi1SRVRPSWFaQ0JkMXNjVTJyM0VDM2xoaWRwU1c1RUoza3ZsaDlSUWlGMFJtV1JiMGJGMmFBcDZCVDlTQzZ5czZZTHVQNVVjMGZSb1hvMXdWRUtmQWFtdnY2cGRSYmdkTFBLVHVvdWN3X2JYYzFvUXZYbmZIdmVBbnU4UU4wMDFQQWV5cURBenpJdzFVNTN3aFAyRzNubVVhSm5pQ3VIS2kwVTZGak15NzlEZE0?oc=5",
+      "publishedAt": "2026-12-18T05:37:32Z",
+      "officialSource": false
+    },
+    {
+      "id": "6249acce71ee4211bedc",
+      "section": "world",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "excerpt": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T05:18:13Z",
+      "officialSource": false
+    },
+    {
+      "id": "d144613ccacb802de056",
+      "section": "world",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "excerpt": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T03:13:59Z",
+      "officialSource": false
+    },
+    {
+      "id": "10e7ff2737fac42d5a05",
+      "section": "us",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "excerpt": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T02:38:57Z",
+      "officialSource": false
+    },
+    {
+      "id": "868651828eac864b4f75",
+      "section": "technology",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "excerpt": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T02:13:28Z",
+      "officialSource": false
+    },
+    {
+      "id": "c3b3de301092ad17d3c0",
+      "section": "world",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "excerpt": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T02:02:10Z",
+      "officialSource": false
+    },
+    {
+      "id": "fafb8b482d1a387cfe0a",
+      "section": "us",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "excerpt": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T01:30:09Z",
+      "officialSource": false
+    },
+    {
+      "id": "48e66eda3dd5bcb7b36e",
+      "section": "world",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "excerpt": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:34:48Z",
+      "officialSource": false
+    },
+    {
+      "id": "e53cf84bf1adf7cdec04",
+      "section": "world",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+      "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:32:48Z",
+      "officialSource": false
+    },
+    {
+      "id": "3612b96fe5ab576bd1b9",
+      "section": "world",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "excerpt": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:17:57Z",
+      "officialSource": false
+    },
+    {
+      "id": "01e3cb4434992eb609d1",
+      "section": "world",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:02:50Z",
+      "officialSource": false
+    },
+    {
+      "id": "4a122a874b3ae68ab1ed",
+      "section": "cricket",
+      "title": "Melbourne Stars v Adelaide Strikers - Big Bash scorecard",
+      "excerpt": "Latest scorecard as Melbourne Stars face Adelaide Strikers in the Big Bash.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243252?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "6c24579482fbed18c595",
+      "section": "immigration",
+      "title": "Dead or Alive? Where the H-1B Payment and Proposed H-1B and OPT Fees Stand - The National Law Review",
+      "excerpt": "Dead or Alive? Where the H-1B Payment and Proposed H-1B and OPT Fees Stand The National Law Review",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQk1DN3lHODRCazBrVXhydkQ4VGFRRVduX2VjQVpUbUo2dXdVNnBCbmg5Z3VmRGNuaUZPUHZfZHZ5SVBzNzRNT1hxSmpUaWd6ZXVKTTNmYjRzd0xRS3ZZUUktRTlxZHhrZG51c3hpOG16Qkx0Ynl6SVFCN1ZuQlpDbFpyMThyVndNR01nbzdBRGtRc005X3FjZDdFQjdDQlhVX3dpRdIBqgFBVV95cUxOajc5MlBwaXVtT2tqZVJod0o2dmtLTHI2U2g3OHI1Y0VDX1ZJVHNadGJFNWE3THhDOUFnUEpPTExwSHJ0SjVOcVQ1N25VOFE0MXFDMnZtTjI2bEpKb3FmT3dfcFhfVHVMa2FhUmlaQ3lqQkNDXzdvb2c0OTFleGNBRTlIalJ0OGxwMEl1b1VWMy05QXc2MkhtYk5maDkzR3VzUWpLNTg2WmoyZw?oc=5",
+      "publishedAt": "2026-12-17T23:45:19Z",
+      "officialSource": false
+    },
+    {
+      "id": "ef9e4bc38abeaba4ed67",
+      "section": "technology",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "excerpt": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitH…",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "publishedAt": "2026-12-17T23:34:10Z",
+      "officialSource": false
+    },
+    {
+      "id": "8b76c9ab02743720f7e0",
+      "section": "us",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:22:33Z",
+      "officialSource": false
+    },
+    {
+      "id": "7efad69dd98450ee87cb",
+      "section": "football",
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "excerpt": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:14:55Z",
+      "officialSource": false
+    },
+    {
+      "id": "9f7e017440f4b6ec6977",
+      "section": "football",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "excerpt": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:09:32Z",
+      "officialSource": false
+    },
+    {
+      "id": "4db56cb9b77c9ea93d32",
+      "section": "us",
+      "title": "What to know about Epstein Files Transparency Act II and when files could be released",
+      "excerpt": "US lawmakers vote to override Trump's veto of the bill, compelling the release of more files related to Epstein, the late convicted sex offender.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T22:41:23Z",
+      "officialSource": false
+    },
+    {
+      "id": "4c217354bc319de9513b",
+      "section": "us",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "excerpt": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T22:41:04Z",
+      "officialSource": false
+    },
+    {
+      "id": "f5898cfea07373b20b57",
+      "section": "football",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "excerpt": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T22:30:26Z",
+      "officialSource": false
+    },
+    {
+      "id": "00829b1abdf4ece199e0",
+      "section": "world",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "excerpt": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T22:13:02Z",
+      "officialSource": false
+    },
+    {
+      "id": "40989ee335a5a302b293",
+      "section": "cricket",
+      "title": "Talksport commentator Nicholas apologises for suicide remark",
+      "excerpt": "Talksport commentator Mark Nicholas apologises after making a reference to suicide on the opening day of England's first Test in South Africa.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T22:05:43Z",
+      "officialSource": false
+    },
+    {
+      "id": "7861a2e65be39e795e7f",
+      "section": "technology",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "excerpt": "OpenAI canceled plans to unveil the gadget this year.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "publishedAt": "2026-12-17T21:45:45Z",
+      "officialSource": false
+    },
+    {
+      "id": "664a40d173c7ef0df953",
+      "section": "us",
+      "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+      "excerpt": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T21:41:01Z",
+      "officialSource": false
+    },
+    {
+      "id": "0922fb1151d36881d2ea",
+      "section": "football",
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "excerpt": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T21:24:52Z",
+      "officialSource": false
+    },
+    {
+      "id": "d8c95f32a4ac17913c64",
+      "section": "technology",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "excerpt": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "publishedAt": "2026-12-17T20:51:14Z",
+      "officialSource": false
+    },
+    {
+      "id": "ab7d001fe145e4086ff2",
+      "section": "us",
+      "title": "US population grows at lowest rate since records began, as more people leave than enter",
+      "excerpt": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T20:30:46Z",
+      "officialSource": false
+    },
+    {
+      "id": "2113005b44071f710bae",
+      "section": "immigration",
+      "title": "International Athlete Cap Reaches Beyond F-1 Students, Text Shows - immigration-analytics.com",
+      "excerpt": "International Athlete Cap Reaches Beyond F-1 Students, Text Shows immigration-analytics.com",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDN3TEtUQW5ZT05fU01JZ3RvTTh3UldDdmg5RkU2bnpoLVNLVklFOVRGWE1LT0ItajU1dnhqX3pud0pEaXBJWklsSlRQY3YwNkl3VE9LcU9yRXRTelUySjV3b2MwMDVHZUgwSkE2U1ZTVXN5djJTTE41UkhxSWRtdFg5U3lPb0JFdkVvdXNmT3d6RlZMU3c?oc=5",
+      "publishedAt": "2026-12-17T20:01:20Z",
+      "officialSource": false
+    },
+    {
+      "id": "daecdb2cff8034d35b19",
+      "section": "technology",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "excerpt": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "publishedAt": "2026-12-17T19:51:27Z",
+      "officialSource": false
+    },
+    {
+      "id": "db5242bfd97bbcf41de5",
+      "section": "us",
+      "title": "Moment Senate votes to override Trump's veto of Epstein files bill",
+      "excerpt": "The Epstein Files Transparency Act II has become law after the US Senate voted 98-1 to override President Donald Trump's veto.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T19:41:17Z",
+      "officialSource": false
+    },
+    {
+      "id": "2becfceb9a412ae35304",
+      "section": "cricket",
+      "title": "How debutant Tribe seized the day in the Bullring",
+      "excerpt": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T19:32:40Z",
+      "officialSource": false
+    },
+    {
+      "id": "6e7ea7e472f6048af275",
+      "section": "football",
+      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "excerpt": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T19:24:16Z",
+      "officialSource": false
+    },
+    {
+      "id": "ea46a6670cc52a498bb1",
+      "section": "technology",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "publishedAt": "2026-12-17T19:18:22Z",
+      "officialSource": false
+    },
+    {
+      "id": "4d7751c640d90b38e806",
+      "section": "immigration",
+      "title": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "excerpt": "Today, U.S. Citizenship and Immigration Services (USCIS) published a new edition of Form N-400, Application for Naturalization that collects additional information, including aliens’ social media usernames or handles.",
+      "source": "USCIS",
+      "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+      "publishedAt": "2026-12-17T19:07:43Z",
+      "officialSource": true
+    },
+    {
+      "id": "235cf5f2fe9f4e450f16",
+      "section": "cricket",
+      "title": "ECB announces new framework to protect county game",
+      "excerpt": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T18:56:35Z",
+      "officialSource": false
+    },
+    {
       "id": "f22d05d4be80f1e0889a",
       "section": "technology",
       "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
@@ -24,6 +494,16 @@
       "officialSource": false
     },
     {
+      "id": "33c9d2363f12e8128300",
+      "section": "immigration",
+      "title": "MotoGP takes cues from F1 as Rivola calls for more glamour - Howl.Link",
+      "excerpt": "MotoGP takes cues from F1 as Rivola calls for more glamour Howl.Link",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Td3lUQVFzNmlMcmtmQlhrYi1KaXcwU1Bobm84SE8zT2hTVVRNUGJydVRKYTFFMV9oMEpJ?oc=5",
+      "publishedAt": "2026-12-17T18:42:02Z",
+      "officialSource": false
+    },
+    {
       "id": "01f5ace1845ce5e19faa",
       "section": "us",
       "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
@@ -31,16 +511,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T18:36:14Z",
-      "officialSource": false
-    },
-    {
-      "id": "10e7ff2737fac42d5a05",
-      "section": "us",
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "excerpt": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T18:26:09Z",
       "officialSource": false
     },
     {
@@ -191,476 +661,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T16:38:34Z",
-      "officialSource": false
-    },
-    {
-      "id": "8d056af5784804274067",
-      "section": "football",
-      "title": "Football Daily",
-      "excerpt": "This window could be chaotic. Miguel Delaney & Tom Allnutt join Rick & Lloyd to explain.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:37:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "70d5ea88ccbce60799ac",
-      "section": "us",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "excerpt": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:30:26Z",
-      "officialSource": false
-    },
-    {
-      "id": "9dad1781ae07afd53f44",
-      "section": "immigration",
-      "title": "Foreign student visas likely driver of lower migration - Yahoo News Australia",
-      "excerpt": "Foreign student visas likely driver of lower migration Yahoo News Australia",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemhzVUZSenRzSmlDLTRxOVlFaVlTbjBrcU5TZlQwOXNmWlk4LVRvOHk0SnNkN0JJZ1JpdG9jUFVfOXNxVkczYkcxYmExQ01hYWd0bHZnalhsZmQ5TnhxUUNpQ3dLRFBOMVUwdTNET25ZNkdzTU5IcTlzZDRibUQ3RW93?oc=5",
-      "publishedAt": "2026-12-17T16:30:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "36aac7775c460ef0300b",
-      "section": "football",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "excerpt": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:29:22Z",
-      "officialSource": false
-    },
-    {
-      "id": "ab7d001fe145e4086ff2",
-      "section": "us",
-      "title": "US population grows at lowest rate since records began, as more people leave than enter",
-      "excerpt": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:27:47Z",
-      "officialSource": false
-    },
-    {
-      "id": "da5481f5b16a957eb967",
-      "section": "immigration",
-      "title": "US Student Visa Rules 2026: Court Strikes Down New Visa Policy for Foreign Students - LiveChennai",
-      "excerpt": "US Student Visa Rules 2026: Court Strikes Down New Visa Policy for Foreign Students LiveChennai",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obkdNQTZYYmJqd3ZyNXBwOHB3OWo4SGtCTjFGZEtGNm1NOUN3aEp5UXczSUFVTVNXYmFVUnNmTTRBbndLQUtYMGIyVnl2NEpZeHJKOVdQa0ZoTDdHSHdVTFlJY0J6RXB4SlRlSlRrOC1fLVMzaThN?oc=5",
-      "publishedAt": "2026-12-17T16:02:54Z",
-      "officialSource": false
-    },
-    {
-      "id": "c8410c0f310fc33b50d3",
-      "section": "cricket",
-      "title": "Captain Balderson out to restore Lancashire grit",
-      "excerpt": "New Lancashire captain George Balderson wants to tap into past successes to spark a Red Rose revival in 2027.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:59:04Z",
-      "officialSource": false
-    },
-    {
-      "id": "37e08adebce28da5f147",
-      "section": "world",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "excerpt": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:55:52Z",
-      "officialSource": false
-    },
-    {
-      "id": "420d8676b423d56ee79d",
-      "section": "world",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "excerpt": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:54:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "f53d76f10ce424a24db6",
-      "section": "cricket",
-      "title": "Nortje derails England's solid start to Fleming era",
-      "excerpt": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:43:03Z",
-      "officialSource": false
-    },
-    {
-      "id": "8f17d237960c1ea3999f",
-      "section": "cricket",
-      "title": "Elworthy to step down as Surrey CEO",
-      "excerpt": "Steve Elworthy is to step down as Surrey chief executive in April after more than five years in the role.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/crvg22qz6ey0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:42:59Z",
-      "officialSource": false
-    },
-    {
-      "id": "1cad06ffbb5f98ccf11f",
-      "section": "football",
-      "title": "Ex-England star Ince charged with assaulting police officer",
-      "excerpt": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:31:35Z",
-      "officialSource": false
-    },
-    {
-      "id": "efcfc3ce741b4ef9853e",
-      "section": "football",
-      "title": "Moore not concerned by Wrexham goal drought",
-      "excerpt": "Wrexham striker Kieffer Moore says he is not overly concerned by his recent lack of goals and insists he will continue working hard for the team.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjvg22q3g543o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:29:02Z",
-      "officialSource": false
-    },
-    {
-      "id": "7798a0596c9f3e876bca",
-      "section": "cricket",
-      "title": "Briggs replaces Mills as Sussex's T20 captain",
-      "excerpt": "Tymal Mills steps down as Sussex's T20 captain and is replaced by Danny Briggs.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckm2mm88lm7no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T15:09:44Z",
-      "officialSource": false
-    },
-    {
-      "id": "ecc391af398232e25b70",
-      "section": "cricket",
-      "title": "Two brothers, two international 50s, one proud dad",
-      "excerpt": "BBC Sport meets Mark Tribe, whose sons Asa and Zak scored 50s for Jersey and England on the same day.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:59:17Z",
-      "officialSource": false
-    },
-    {
-      "id": "63cfa04e8668d9c8ebcb",
-      "section": "world",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "excerpt": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:55:05Z",
-      "officialSource": false
-    },
-    {
-      "id": "b93b9069122bc93e8878",
-      "section": "football",
-      "title": "Edwards in Norwich frame as Canaries assess options",
-      "excerpt": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:54:53Z",
-      "officialSource": false
-    },
-    {
-      "id": "936728991a6643e2624c",
-      "section": "india",
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "excerpt": "India said the vessel was attacked on Wednesday and that two of the missing were Indian nationals.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:42:20Z",
-      "officialSource": false
-    },
-    {
-      "id": "12f176abc205ce559d95",
-      "section": "football",
-      "title": "Rangers' Neil out for two months after operation",
-      "excerpt": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:20:42Z",
-      "officialSource": false
-    },
-    {
-      "id": "eb0c327905af5daddeb7",
-      "section": "technology",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "excerpt": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "publishedAt": "2026-12-17T14:10:45Z",
-      "officialSource": false
-    },
-    {
-      "id": "1f48d1b778860cc75489",
-      "section": "us",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:03:48Z",
-      "officialSource": false
-    },
-    {
-      "id": "c7e65d5a9493b9edf986",
-      "section": "us",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "excerpt": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T13:52:29Z",
-      "officialSource": false
-    },
-    {
-      "id": "b4e35036329ddca7b558",
-      "section": "cricket",
-      "title": "Stumped",
-      "excerpt": "Pathirana, Stokes, Baker, Marsh and Fraser-McGurk secure big money moves",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct99gc?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T13:36:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "fcd2c293d7eda6060992",
-      "section": "immigration",
-      "title": "UK govt issues student visa reminder, lists documents applicants must have before applying - People Daily",
-      "excerpt": "UK govt issues student visa reminder, lists documents applicants must have before applying People Daily",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHBaUjNuTDhqeHY3aHRCcUpzdVVld1M1OGZxMThxbVUwaERHdVNJcTA0UEl2bnRhTmxteHNscWg1eDNUSGlxTEJGVVJwLU1NRFlqRzgxLWw4VXNLeVozSng0QXdPU3BFaE1pTnlvNDhQSnNWTlpFTUx5QjRpTTIzSHczWEN6d1JldUFnRlBjdF8zdjVoZnBCbHVNZVliYVFtYmlyQlZ2NEV1RGI3enpKUTZ0QmVSYk5sQkZuaklNaw?oc=5",
-      "publishedAt": "2026-12-17T13:29:15Z",
-      "officialSource": false
-    },
-    {
-      "id": "40989ee335a5a302b293",
-      "section": "cricket",
-      "title": "Talksport apologises for Nicholas' suicide remark",
-      "excerpt": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T13:17:53Z",
-      "officialSource": false
-    },
-    {
-      "id": "4ed3184ae4930d40629a",
-      "section": "technology",
-      "title": "England's esports team crowned champions of Europe",
-      "excerpt": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T13:05:17Z",
-      "officialSource": false
-    },
-    {
-      "id": "2c21c08009a4aebf4aa6",
-      "section": "football",
-      "title": "England's World Cup group stage TV picks revealed",
-      "excerpt": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T13:00:10Z",
-      "officialSource": false
-    },
-    {
-      "id": "01c0ecb41d5f0e6ee712",
-      "section": "technology",
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "excerpt": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "publishedAt": "2026-12-17T13:00:01Z",
-      "officialSource": false
-    },
-    {
-      "id": "bf2d315ab7dada5fb2fe",
-      "section": "football",
-      "title": "Euro Leagues",
-      "excerpt": "The first red card of Scott McTominay’s career - plus can Lazio stay on top in Serie A?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0ptrhsn?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T12:56:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "96ad9a5a5bb7e9366152",
-      "section": "world",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "excerpt": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T12:55:51Z",
-      "officialSource": false
-    },
-    {
-      "id": "5f83ac6fa7b4a0415af2",
-      "section": "football",
-      "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
-      "excerpt": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T12:50:33Z",
-      "officialSource": false
-    },
-    {
-      "id": "9b550e3fb1ddce7f832e",
-      "section": "technology",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "excerpt": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "publishedAt": "2026-12-17T12:15:24Z",
-      "officialSource": false
-    },
-    {
-      "id": "bdcfdbf15a144bee6426",
-      "section": "football",
-      "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-      "excerpt": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T12:03:43Z",
-      "officialSource": false
-    },
-    {
-      "id": "cdd6332d9fef4dced80f",
-      "section": "technology",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "excerpt": "Experts explain why open models don’t work quite like open source software.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "publishedAt": "2026-12-17T12:00:05Z",
-      "officialSource": false
-    },
-    {
-      "id": "10c9951cea8cdabfe96a",
-      "section": "cricket",
-      "title": "Who has played the most career Test matches?",
-      "excerpt": "Joe Root will move up the list of all-time Test appearances when England face Pakistan at Edgbaston",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T11:56:22Z",
-      "officialSource": false
-    },
-    {
-      "id": "e6cfad19a409f75e1318",
-      "section": "f1",
-      "title": "Ferrari want 'confident humility' from new team boss",
-      "excerpt": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T11:55:07Z",
-      "officialSource": false
-    },
-    {
-      "id": "109968913d89d4835896",
-      "section": "football",
-      "title": "Russo scores hat-trick as Arsenal thrash Inter",
-      "excerpt": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T11:53:02Z",
-      "officialSource": false
-    },
-    {
-      "id": "1cf8fcca005ee66669be",
-      "section": "immigration",
-      "title": "Data shows a 9% fall in international student enrollment across U.S. - The Mesa Press",
-      "excerpt": "Data shows a 9% fall in international student enrollment across U.S. The Mesa Press",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXlXSjlPRkltblUtRzV0dmhDZ2tFMDFaVDhMbS1zYjNGVFRDOUNWSUZOSl9PRHdDSjhIaHA3MkJrZnNpYTJCOXZHVktESFhSd05aZmJYQUctdkdMVzJoQWNvcTRYWkxZeHdvdVhGZVhKTUJrTmpwMElyT1BEWnVaR3BtQUVwM1lYaVZWa1dkNUlGbTNTT0l3bnc5VHRibHhXemNmeVB0bFRXLXc1LWc?oc=5",
-      "publishedAt": "2026-12-17T11:44:04Z",
-      "officialSource": false
-    },
-    {
-      "id": "3e0dd0d05e05b3787f3d",
-      "section": "world",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "excerpt": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T11:20:14Z",
-      "officialSource": false
-    },
-    {
-      "id": "cce7e905f003b0f3a883",
-      "section": "immigration",
-      "title": "State Dept urges early US student visa applications amid stricter vetting rules - FlipItMoney",
-      "excerpt": "State Dept urges early US student visa applications amid stricter vetting rules FlipItMoney",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ2tGNDNVYTcyQUtva2ZSRWg2Q0ZtTTR2ajNWbUN2cjZES1RPMDNta2ZoZUlBa0dzem80cU43dTNJVVZqWVlmTXQ3cTBDbHRrblozalVhLW0tRTBoTHRnMWd4NVBsREhRTXYtTVplODNDYXlMd01Ycm5KT3l2M2xoNkZJUlJjTlVUSXMwUVhua1NEODVnSnNIVFVPQThmQS14QmtONlB5dHlkZw?oc=5",
-      "publishedAt": "2026-12-17T10:59:45Z",
-      "officialSource": false
-    },
-    {
-      "id": "4db56cb9b77c9ea93d32",
-      "section": "us",
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "excerpt": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T10:59:20Z",
-      "officialSource": false
-    },
-    {
-      "id": "8dc33607b62cdcec2319",
-      "section": "cricket",
-      "title": "Which England player has had the most Test team-mates?",
-      "excerpt": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T10:42:11Z",
-      "officialSource": false
-    },
-    {
-      "id": "47271b9d33dca3d3f09f",
-      "section": "immigration",
-      "title": "Bluehawks Edu Finds Three Recurring Errors in Refused F-1 Visa Applications - EIN Presswire",
-      "excerpt": "Bluehawks Edu Finds Three Recurring Errors in Refused F-1 Visa Applications EIN Presswire",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnRCZ0NGUmRUNTZVclV0Q3AzQmVpdG1CSnF0YzllX1hoc2xXTXdTUmRiZ19zdU9HWkl1MkFNQ3pIY01tTE0zUVQ5MU5IWEQ2ZXJvNHNpTkM2VEZhMGpybmxqOGhSUDNTV1Eta05IM0JzdGt6WmNRMXFXSEs3aHlUeGhMMXQtUk5hclNockNmMWRFS3c4TmVodFpJcXZBaVE4OEw3UHo2QzM0cnJwTVlCVFQ5VS1SSTMwZG84WlVKdw?oc=5",
-      "publishedAt": "2026-12-17T10:22:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "588f1c7fa9ab1f57ee40",
-      "section": "us",
-      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-      "excerpt": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T10:12:48Z",
-      "officialSource": false
-    },
-    {
-      "id": "114f877197fa559c2b98",
-      "section": "technology",
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "excerpt": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T10:07:16Z",
-      "officialSource": false
-    },
-    {
-      "id": "9930962ef550ffb35eee",
-      "section": "cricket",
-      "title": "Jersey impress in World Cup qualifying win over Canada",
-      "excerpt": "Jersey put in one of their most impressive international displays as they beat Canada by 47 runs in their penultimate ICC Cricket World Cup Qualifier Play-off match.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c34gnnre8rpzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T09:44:33Z",
-      "officialSource": false
-    },
-    {
-      "id": "5829c56a2f2d40d36ce0",
-      "section": "immigration",
-      "title": "US State Department warns international students of longer visa processing times as Trump's new vetting o - The Times of India",
-      "excerpt": "US State Department warns international students of longer visa processing times as Trump's new vetting o The Times of India",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNbXJRV2FvUGJwYzl6NXhpMUxqVG9MTG9DV19tZlp3LWc2X2ViRU5kWHkyOEt1enMzYVREQVZ2Qi04bU1ReHotODRRejhIS3l2NUR0Y09BZGxyZjNER3RUc0d6RjB6ZERabUQ5TDVUQTBZX2pZeldCN2l5QTJ3MEdscjVuVE1DR2JLWmpjVWE1MTkwdjdlUkVUOGlrNHZNZ1UzbFpPME1faklFVjRhZHhfX3ZyaEY5dzgtYmlocGdUSjIzNTYwZzBJT1d5SW5fcXNWbklSa3VYOGpOYjB2X3psOWw2VmU1ZlJkN24zaVFCbWxib2E1M3BZNFFvWTByOHlDMVlPRjhhVFNPUHJrb05zNTgtTXRsX2V5ZVNYNkJ6dDNYZ1ZxUnA0LTdfWVhpbHlYaHpCdUN6Q3JSbnpMUVZYVXhzbjRJaFFjX09XZFBfdE10LUxzRlhaM3VtVEk3aWljQmdaVldzQVpqM291M2lqb00xTkV4TGPSAfwCQVVfeXFMUGIwaGE4YmtRVUQyWTJxVDI4SnlPYUs3VDRuNC1ibzR0VF9kcE9wZFhSZ0o5dmN5c01XbzdDNjM2OFF0NW1yM0poTkdXYmdYa2kxekRYbG11Z2FWSGR4eVluYmkzcm1ST01KLWJzSkhGUDZESGlsNHYyaTItbkk5Q2c2Q2JFOUF5V2hEV2poRHdmU2pvcnhuTTdqY0tnN3RBMFFPWjVwY19lMV9SRDZOLXJTZWhtZklmOHNKY3lzLThZMW5aNk1TdjVLeEhmcGFXem4xcU1Db09nWllNREJHNkpsT1c0MS1iZVVocUpBZUt3Qk1BY2dnd1BRdlFmZ2xZQVJzYktnQWw5cG5yTXBoUElMYldQdFRudXNoWnhteVRyUUNEUG94SElkd0pZSmhkWC11VlFkd0oxV0F2Q3c3RDR6eG5yd240bGpoSU15Rnh6bXRFNzBtc0hUMFNlMVhzT0syZGJ1R0hua3JORVVIUlQ4ejYwTFpVOUNpRFE?oc=5",
-      "publishedAt": "2026-12-17T09:14:00Z",
       "officialSource": false
     }
   ]
