@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:59:24.654344Z",
+  "updatedAt": "2026-12-25T19:50:09.758882Z",
   "retentionHours": 48,
   "sections": [
     "immigration",
@@ -13,6 +13,106 @@
     "f1"
   ],
   "articles": [
+    {
+      "id": "75e52bf72b46c7325e56",
+      "section": "world",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "excerpt": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T19:26:38Z",
+      "officialSource": false
+    },
+    {
+      "id": "1c664f2b5312d48287ef",
+      "section": "us",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "excerpt": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T17:30:13Z",
+      "officialSource": false
+    },
+    {
+      "id": "133392b9d0b4e85bbfe2",
+      "section": "world",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "excerpt": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T16:09:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "898bbb4544b9be5be75e",
+      "section": "us",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "excerpt": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T14:55:53Z",
+      "officialSource": false
+    },
+    {
+      "id": "6e48c1f1e40fa63475ff",
+      "section": "world",
+      "title": "China warns of global economic chaos over US chip law",
+      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T14:01:20Z",
+      "officialSource": false
+    },
+    {
+      "id": "523362927da6fdee61e8",
+      "section": "world",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "excerpt": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T13:03:48Z",
+      "officialSource": false
+    },
+    {
+      "id": "c825288ef1624854e83b",
+      "section": "cricket",
+      "title": "When England's players held a Christmas panto",
+      "excerpt": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T12:04:29Z",
+      "officialSource": false
+    },
+    {
+      "id": "7d6b19b252146b113050",
+      "section": "football",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "excerpt": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T12:02:24Z",
+      "officialSource": false
+    },
+    {
+      "id": "5342842e274e1eb22fe9",
+      "section": "technology",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "excerpt": "This holiday season, give the gift of repairability.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "publishedAt": "2026-12-25T11:00:28Z",
+      "officialSource": false
+    },
+    {
+      "id": "e550290f800c8e3d5faa",
+      "section": "cricket",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "excerpt": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T09:43:10Z",
+      "officialSource": false
+    },
     {
       "id": "64bcc74fc65494289cf7",
       "section": "immigration",
@@ -31,16 +131,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T08:25:35Z",
-      "officialSource": false
-    },
-    {
-      "id": "523362927da6fdee61e8",
-      "section": "world",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "excerpt": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T05:56:40Z",
       "officialSource": false
     },
     {
@@ -74,6 +164,16 @@
       "officialSource": false
     },
     {
+      "id": "2413644003ad6924f90f",
+      "section": "world",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "excerpt": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T00:09:13Z",
+      "officialSource": false
+    },
+    {
       "id": "efb3091fe550a148802c",
       "section": "world",
       "title": "Australian mainland set for first white Christmas in 20 years",
@@ -81,6 +181,16 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T23:45:25Z",
+      "officialSource": false
+    },
+    {
+      "id": "08b3d7fc9fd06275795b",
+      "section": "world",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "excerpt": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:14:26Z",
       "officialSource": false
     },
     {
@@ -101,16 +211,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T22:55:49Z",
-      "officialSource": false
-    },
-    {
-      "id": "898bbb4544b9be5be75e",
-      "section": "us",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "excerpt": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T21:56:13Z",
       "officialSource": false
     },
     {
@@ -204,26 +304,6 @@
       "officialSource": false
     },
     {
-      "id": "5a5f096f126efeaa9f20",
-      "section": "world",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "excerpt": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T17:14:35Z",
-      "officialSource": false
-    },
-    {
-      "id": "68601bb01536e7c5f3fd",
-      "section": "world",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "excerpt": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T16:58:08Z",
-      "officialSource": false
-    },
-    {
       "id": "c4357db146d6dcd9a85b",
       "section": "football",
       "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
@@ -235,7 +315,7 @@
     },
     {
       "id": "e27dca1367a77838f7d1",
-      "section": "world",
+      "section": "technology",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "source": "BBC News",
@@ -271,16 +351,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T15:35:15Z",
-      "officialSource": false
-    },
-    {
-      "id": "b87f615ace2a4207b1d3",
-      "section": "world",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "excerpt": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T15:31:12Z",
       "officialSource": false
     },
     {
@@ -321,16 +391,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T14:25:11Z",
-      "officialSource": false
-    },
-    {
-      "id": "c3485574c9b7bab6e8ba",
-      "section": "world",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "excerpt": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T14:22:48Z",
       "officialSource": false
     },
     {
@@ -394,6 +454,16 @@
       "officialSource": false
     },
     {
+      "id": "45e19425e4f6e48f4d76",
+      "section": "immigration",
+      "title": "F1: Real Reason Lewis Hamilton Lives in Monaco After Jeremy Clarkson’s ‘Tax Exile’ Remark - GiveMeSport",
+      "excerpt": "F1: Real Reason Lewis Hamilton Lives in Monaco After Jeremy Clarkson’s ‘Tax Exile’ Remark GiveMeSport",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HNVdBWXpHM2VoMG94TjJZYWRib3N0cUd4ODFfYy1nTVhEWDhyWHhQSWJ4M0lRWHBfeGZFRDlrM2k5UFhjN0pmWjhFcHNJVEY3WnVGLWIxU0VWRVVkMHU2WHdGSmg5MERsRC1jcGZDSm0tQVJROEdjNGQ4Yw?oc=5",
+      "publishedAt": "2026-12-24T12:15:02Z",
+      "officialSource": false
+    },
+    {
       "id": "3cc0a77ebb1997b7fb77",
       "section": "football",
       "title": "Quiz: Can you guess our EFL festive footballers XI?",
@@ -411,16 +481,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T12:01:03Z",
-      "officialSource": false
-    },
-    {
-      "id": "fcdf8059ee16d4b5bd37",
-      "section": "football",
-      "title": "Norwich appoint Tomasson head coach in Clement's absence",
-      "excerpt": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T12:00:35Z",
       "officialSource": false
     },
     {
@@ -514,16 +574,6 @@
       "officialSource": false
     },
     {
-      "id": "9410f21fe25ef7add766",
-      "section": "immigration",
-      "title": "2026 Marked Another Year Of Immigration Policy Uncertainty - Duane Morris LLP",
-      "excerpt": "2026 Marked Another Year Of Immigration Policy Uncertainty Duane Morris LLP",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzFHZ1ZyeENzNkhZcEpia2VVeDMwVWNZbFdCVjNYQm5pUXQ2VlRad0xfa2cwb0I5VTlqYUxKQVJOUTkybzA1enVkUnpEaVU3YkZydFRBcERJdkRIS2w2NmxwWnhwZjRKbUhnRWNzb201MDU2RV92Ri1sWEhnQTRSdnYteTBoZm5McVN6NXBaVHdNSTBZck1URzhLdmNObTQ?oc=5",
-      "publishedAt": "2026-12-24T00:28:19Z",
-      "officialSource": false
-    },
-    {
       "id": "55034751fb42176bcb30",
       "section": "cricket",
       "title": "India v Sri Lanka - second T20 scorecard",
@@ -591,76 +641,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "publishedAt": "2026-12-23T21:00:50Z",
-      "officialSource": false
-    },
-    {
-      "id": "00c25e07155cb8e23e8d",
-      "section": "technology",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "excerpt": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "publishedAt": "2026-12-23T19:00:10Z",
-      "officialSource": false
-    },
-    {
-      "id": "3087d1a85f1adc060de5",
-      "section": "us",
-      "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
-      "excerpt": "The Trump administration's sale of Red Cross headquarters to his library foundation has raised concerns.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T18:47:59Z",
-      "officialSource": false
-    },
-    {
-      "id": "0c03e5f7c0aca42bceb1",
-      "section": "technology",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "excerpt": "Without good prompts, AI writes too many words too quickly.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "publishedAt": "2026-12-23T18:30:32Z",
-      "officialSource": false
-    },
-    {
-      "id": "a7021bb8f8f2d65bc569",
-      "section": "technology",
-      "title": "Hundreds of papers include randomly generated data",
-      "excerpt": "Only a subset of cases present the random data as genuine, though.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "publishedAt": "2026-12-23T17:50:51Z",
-      "officialSource": false
-    },
-    {
-      "id": "f3dfeb78785951eb6d0c",
-      "section": "technology",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "excerpt": "Feared China crackdown on rare earths could slow chip production globally.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "publishedAt": "2026-12-23T17:22:03Z",
-      "officialSource": false
-    },
-    {
-      "id": "6cb7df4943869e6cd080",
-      "section": "technology",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "excerpt": "Users can opt out of recommendations.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "publishedAt": "2026-12-23T17:20:38Z",
-      "officialSource": false
-    },
-    {
-      "id": "cf0c95b50ee39154d602",
-      "section": "us",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "excerpt": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T16:02:19Z",
       "officialSource": false
     }
   ]
