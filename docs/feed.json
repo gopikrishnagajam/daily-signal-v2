@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:33:56.328279Z",
+  "updatedAt": "2026-12-29T21:12:11.793844Z",
   "retentionHours": 48,
   "sections": [
     "immigration",
@@ -14,13 +14,423 @@
   ],
   "articles": [
     {
+      "id": "27fc28df53624caf404e",
+      "section": "technology",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "excerpt": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "publishedAt": "2026-12-29T20:41:40Z",
+      "officialSource": false
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e",
+      "section": "world",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "excerpt": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T20:40:58Z",
+      "officialSource": false
+    },
+    {
+      "id": "ceda5e9044ee88aefd31",
+      "section": "technology",
+      "title": "Tech Life",
+      "excerpt": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T20:30:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "969cc718bb79e6d2a72f",
+      "section": "football",
+      "title": "Man City's Donnarumma dropped for Everton game",
+      "excerpt": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T20:00:14Z",
+      "officialSource": false
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "section": "world",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T19:26:38Z",
+      "officialSource": false
+    },
+    {
+      "id": "1666d41a569d401eac8c",
+      "section": "football",
+      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+      "excerpt": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T19:21:32Z",
+      "officialSource": false
+    },
+    {
+      "id": "a357eb04d5d8d2d26252",
+      "section": "football",
+      "title": "Oxford to appoint Appleton as interim head coach",
+      "excerpt": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T19:18:47Z",
+      "officialSource": false
+    },
+    {
+      "id": "77490cb62125ec19e0fe",
+      "section": "cricket",
+      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "excerpt": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T19:13:29Z",
+      "officialSource": false
+    },
+    {
+      "id": "388bf72a5d9a39843c7d",
+      "section": "us",
+      "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+      "excerpt": "From Los Angeles to New York and Washington DC, Americans protested the strikes on Cuba.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T19:03:56Z",
+      "officialSource": false
+    },
+    {
+      "id": "86c2683b514381ac77d1",
+      "section": "us",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "excerpt": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T18:33:55Z",
+      "officialSource": false
+    },
+    {
+      "id": "c72f9d0df8ea6cc2ebbc",
+      "section": "technology",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "excerpt": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "publishedAt": "2026-12-29T18:10:01Z",
+      "officialSource": false
+    },
+    {
+      "id": "0528056fec38607e1944",
+      "section": "world",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "excerpt": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T17:54:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "31a0fa3d3e88bd6110b5",
+      "section": "us",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "excerpt": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T17:48:33Z",
+      "officialSource": false
+    },
+    {
+      "id": "5c315a93f7ef94c248ab",
+      "section": "immigration",
+      "title": "USCIS Information Sharing Guidance Covers State Voter Checks - immigration-analytics.com",
+      "excerpt": "USCIS Information Sharing Guidance Covers State Voter Checks immigration-analytics.com",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVJNUVVpWFNsS0lPZVFidVBCUDNYQlhNUWRyRUtDcXk4LU51OFYwR3RWTW9xY2FnZzBzQ3hiaFAzMnBrcDdMVTkyZVpfWGU4bkJTTTBRaUxQVEJ0a0h1aGQtUmgzM2JJMEVuQXZDck9TcGxBRlBId0FCYTFXOGNoV1hxTnZsVWRmcUtiNTNFb2VWa2kw?oc=5",
+      "publishedAt": "2026-12-29T17:46:38Z",
+      "officialSource": false
+    },
+    {
+      "id": "a03a72611939819e0763",
+      "section": "football",
+      "title": "Why did clubs fail to vote through youth football changes in 2026?",
+      "excerpt": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T17:30:56Z",
+      "officialSource": false
+    },
+    {
+      "id": "bb2913a50351552811c7",
+      "section": "immigration",
+      "title": "US Visa Changes in 2026: H-1B, Green Cards and Student Rules - IndiaWest",
+      "excerpt": "US Visa Changes in 2026: H-1B, Green Cards and Student Rules IndiaWest",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWR3YkdvY2Q3cXpfc3MyYktrTE1oTHU5T0c2dGR2OUZwZklTOTYtWmdxTUFzRTUxeU41QWg5dXdlTkRPS0ZLUE5ybVFfTVhsSXd2clRMYkxRRHRXSUc3SjdwRFJGbExPRHlDd2RjUHJKY2VlTzJpVVNqSG5RcTNnN014OUpuQ3QzMTJESHVB?oc=5",
+      "publishedAt": "2026-12-29T17:30:50Z",
+      "officialSource": false
+    },
+    {
+      "id": "be4633cdb9c3c8938d73",
+      "section": "football",
+      "title": "Aluko likely to lead Ipswich in next two games",
+      "excerpt": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T17:20:53Z",
+      "officialSource": false
+    },
+    {
+      "id": "857f2026d91c2d748668",
+      "section": "football",
+      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "excerpt": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:47:20Z",
+      "officialSource": false
+    },
+    {
+      "id": "bf1d05f15d7d7363ba9e",
+      "section": "world",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "excerpt": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:44:33Z",
+      "officialSource": false
+    },
+    {
+      "id": "90ccd33e36c088864c81",
+      "section": "cricket",
+      "title": "Test Match Special Podcast",
+      "excerpt": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:11:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "b0c49d2403a8341e0bef",
+      "section": "technology",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things…",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "476645e9c8849b74013d",
+      "section": "cricket",
+      "title": "South Africa's Markram fined after bat hits fan",
+      "excerpt": "South Africa opener Aiden Markram is fined 20 per cent of his match fee after he threw a bat that rebounded and struck an England supporter.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T15:11:28Z",
+      "officialSource": false
+    },
+    {
+      "id": "67d0033c251a808e86e0",
+      "section": "us",
+      "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+      "excerpt": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T15:03:20Z",
+      "officialSource": false
+    },
+    {
+      "id": "19ada26b9b1cd7098966",
+      "section": "world",
+      "title": "How the rivalry between the US and Cuba began",
+      "excerpt": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T15:02:48Z",
+      "officialSource": false
+    },
+    {
+      "id": "2a55ca047d97f80d1e1c",
+      "section": "cricket",
+      "title": "Fleming 'learning a lot' from 'different' Brook",
+      "excerpt": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T14:35:57Z",
+      "officialSource": false
+    },
+    {
+      "id": "e0bd4df9d5595a2e6dad",
+      "section": "us",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "excerpt": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T14:27:41Z",
+      "officialSource": false
+    },
+    {
+      "id": "6e8cdcf9ee66972bf051",
+      "section": "football",
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "excerpt": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T14:17:07Z",
+      "officialSource": false
+    },
+    {
+      "id": "c3e4a9241f018461cf58",
+      "section": "football",
+      "title": "McInnes warns of Dundee threat to Premiership leaders",
+      "excerpt": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T14:03:29Z",
+      "officialSource": false
+    },
+    {
+      "id": "9350e0715bda690d37a6",
+      "section": "football",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "excerpt": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T14:00:33Z",
+      "officialSource": false
+    },
+    {
+      "id": "3a0b58c9d009d7f0aa3c",
+      "section": "cricket",
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "excerpt": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T13:57:24Z",
+      "officialSource": false
+    },
+    {
       "id": "e5a7922554fce0f0805a",
       "section": "world",
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
       "excerpt": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T09:13:04Z",
+      "publishedAt": "2026-12-29T13:52:30Z",
+      "officialSource": false
+    },
+    {
+      "id": "46dddb6a9b111b6d232b",
+      "section": "world",
+      "title": "US strike on Havana in maps and images",
+      "excerpt": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T13:34:52Z",
+      "officialSource": false
+    },
+    {
+      "id": "15d617f0b92d95d972a1",
+      "section": "cricket",
+      "title": "England crumble to huge defeat in second Test",
+      "excerpt": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T13:15:53Z",
+      "officialSource": false
+    },
+    {
+      "id": "6e2d2e0310acd67dffe5",
+      "section": "cricket",
+      "title": "A collective top-order disappointment - SA-England player ratings",
+      "excerpt": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T13:06:40Z",
+      "officialSource": false
+    },
+    {
+      "id": "37b7c787d55b20ed8bc6",
+      "section": "technology",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "excerpt": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "publishedAt": "2026-12-29T13:00:18Z",
+      "officialSource": false
+    },
+    {
+      "id": "197790bfb527e37fb06d",
+      "section": "technology",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "excerpt": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "publishedAt": "2026-12-29T12:00:15Z",
+      "officialSource": false
+    },
+    {
+      "id": "2992aec2667e3e04864a",
+      "section": "football",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "excerpt": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T11:39:58Z",
+      "officialSource": false
+    },
+    {
+      "id": "dc51141fde8b70469cc2",
+      "section": "world",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "excerpt": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T11:22:35Z",
+      "officialSource": false
+    },
+    {
+      "id": "1b86ecdae86d9f089fa6",
+      "section": "world",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "excerpt": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T11:19:52Z",
+      "officialSource": false
+    },
+    {
+      "id": "4e4215a8808ee155ff32",
+      "section": "immigration",
+      "title": "DHS Finalizes H-1B Cap Registration Fee - Legal 500",
+      "excerpt": "DHS Finalizes H-1B Cap Registration Fee Legal 500",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSEhuTERqajdMSzJZOTNsZFYtTVJ1ZnF3OTdPYzhBUXljNlp2V0tfZnBPSTdXRFVZOFFacFFxdmljRmlSNUZDRXhZNEJ0WExvNkU2aXZFRVlXUjZldWdNX1hGd1E5d2VTa3JtbmRuWlVsc3RTRGk1a25qSDVhbUh5bHR5OGlGeDdBYUtFNDJqTGc4M2VPS3NRTEwtVkZsZDR5X0JZaWh3?oc=5",
+      "publishedAt": "2026-12-29T11:11:51Z",
+      "officialSource": false
+    },
+    {
+      "id": "d1cd38d2b602ec238497",
+      "section": "football",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "excerpt": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T10:11:39Z",
+      "officialSource": false
+    },
+    {
+      "id": "07d6f0932248cbd43deb",
+      "section": "immigration",
+      "title": "From H-1B to Green Cards: How U.S. Immigration Could Change in 2027 - Newsweek",
+      "excerpt": "From H-1B to Green Cards: How U.S. Immigration Could Change in 2027 Newsweek",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVTBSbjFXZHUtRjlYNk5yYi16RjVuRG0zOUxmT09tYzJ3MFNzWTQ3ZmdJY3hrbnkxcTd6bGtsdWJfT1dwNDBleFNUNy1qSDZoOHN5ZDJvTExscm5OQkMzUUxOU1EtOFJKYUl6LWxfR1ktVnJPbk1NbHRKajVwd0dMYk1vbm5BVHRsczhzYXVpbU9SX1RIOFdneE41THNrVW9X?oc=5",
+      "publishedAt": "2026-12-29T10:00:00Z",
       "officialSource": false
     },
     {
@@ -44,16 +454,6 @@
       "officialSource": false
     },
     {
-      "id": "9ce4ecf2b8eea4b4a4e7",
-      "section": "football",
-      "title": "The potential striker signings that could save a club's season",
-      "excerpt": "BBC Sport looks at some of the strikers who could be available this January.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T08:21:46Z",
-      "officialSource": false
-    },
-    {
       "id": "b09c7859668dc186959e",
       "section": "us",
       "title": "Watch: People elated and dancing in Miami's Little Havana",
@@ -64,73 +464,13 @@
       "officialSource": false
     },
     {
-      "id": "21838bd9b2d7d1cd977a",
-      "section": "football",
-      "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
-      "excerpt": "Scottish Footbal Debrief - Celtic's statistical puzzle and Hibs' struggle for goals.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwhpmk?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T08:00:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "c8682498090becf723ab",
-      "section": "football",
-      "title": "The amateur goalkeepers with millions of online fans",
-      "excerpt": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T07:32:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "456e6cc0a55aec8329a4",
-      "section": "football",
-      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "excerpt": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T06:53:11Z",
-      "officialSource": false
-    },
-    {
-      "id": "0bf100953b583412de6f",
-      "section": "football",
-      "title": "Who am I? Plus today's other quizzes",
-      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T06:35:48Z",
-      "officialSource": false
-    },
-    {
-      "id": "4b3bf4347b8fd6feb65e",
-      "section": "world",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T05:18:53Z",
-      "officialSource": false
-    },
-    {
-      "id": "dc51141fde8b70469cc2",
-      "section": "world",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "excerpt": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T05:11:42Z",
-      "officialSource": false
-    },
-    {
-      "id": "3d19ce7b6f873ad5353a",
-      "section": "football",
-      "title": "The Welshman trying to improve world's second-worst team",
-      "excerpt": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T04:45:25Z",
+      "id": "ff09336b7c739ddd5e09",
+      "section": "immigration",
+      "title": "H-1B Cap Met For FY 2013 - Legal 500",
+      "excerpt": "H-1B Cap Met For FY 2013 Legal 500",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFlOOUltcFFrS2VsZ28zLXpUbDhPdURhVTRFTExLeUY4TTJDNXlFdmhFOW00UnFEY19rVUdWdFdhRlQtcWVLNG5wVmRzVk5xUFU2U3ViZEtFM3JfQkVaMGhLYzZ0aHJMa05HN0d0c1AzcEh2aVQyTW1MUFRDT3ZabXRiNm40eVdLSnJvQU1mNzItZw?oc=5",
+      "publishedAt": "2026-12-29T07:26:54Z",
       "officialSource": false
     },
     {
@@ -155,7 +495,7 @@
     },
     {
       "id": "1749fdbcff83cb1b5628",
-      "section": "world",
+      "section": "us",
       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
       "excerpt": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
       "source": "BBC News",
@@ -195,7 +535,7 @@
     },
     {
       "id": "a12f5c64690e9bb7f461",
-      "section": "world",
+      "section": "us",
       "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
       "excerpt": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
       "source": "BBC News",
@@ -215,7 +555,7 @@
     },
     {
       "id": "6bb899dae7ab6626e083",
-      "section": "world",
+      "section": "us",
       "title": "How Canada is turning its cultural hits into a soft power play",
       "excerpt": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
       "source": "BBC News",
@@ -234,6 +574,26 @@
       "officialSource": false
     },
     {
+      "id": "dccf650dcf2e75e655d8",
+      "section": "cricket",
+      "title": "Stars thump Hurricanes - Big Bash scorecard",
+      "excerpt": "Latest scorecard as Hobart Hurricanes face Melbourne Stars in the Big Bash League.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "501dacf3998faadd1d20",
+      "section": "us",
+      "title": "Do the US strikes on Cuba violate international law?",
+      "excerpt": "The BBC's Will Vernon looks at whether international law was broken.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6x22xm7ngzzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T22:38:29Z",
+      "officialSource": false
+    },
+    {
       "id": "f702fd13b7b671f254de",
       "section": "immigration",
       "title": "Joint Employer Rule and H-1B Consulting: Where Client Liability Lands - immigration-analytics.com",
@@ -241,16 +601,6 @@
       "source": "Google News (aggregator)",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3A2ZmtweXV6TlNCNGRGTHFDNFMxaFVxdkVJR1ZNMWRqUWIzdkswaE5Jc09WYXlSTXZiR19SblhuQTA4QkRzeXg4R0JVZ0hzWW80eWo2dHV5dF9pTWFmcWphM2d3WUY3RXc3Z1lOeTRVWXUxOElFRFBLZVhXSm9fVG9vZXB1cEJOZlYwZXJRc1dxZFk?oc=5",
       "publishedAt": "2026-12-28T22:11:13Z",
-      "officialSource": false
-    },
-    {
-      "id": "81bb1b562f679b874ccc",
-      "section": "football",
-      "title": "Football Daily",
-      "excerpt": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T21:55:00Z",
       "officialSource": false
     },
     {
@@ -274,16 +624,6 @@
       "officialSource": false
     },
     {
-      "id": "aabc2adedeb3f6718deb",
-      "section": "football",
-      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-      "excerpt": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T20:08:37Z",
-      "officialSource": false
-    },
-    {
       "id": "5b2342bdcf9f7eeb48c9",
       "section": "world",
       "title": "Putin admits Russian cruise missile entered Finnish airspace",
@@ -304,6 +644,16 @@
       "officialSource": false
     },
     {
+      "id": "363fc9a8fb55922f55e1",
+      "section": "world",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "excerpt": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T19:52:02Z",
+      "officialSource": false
+    },
+    {
       "id": "b6d56cd2c3f3a451dc1e",
       "section": "technology",
       "title": "Scientists turned fish cells into lasers",
@@ -311,356 +661,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "publishedAt": "2026-12-28T19:35:02Z",
-      "officialSource": false
-    },
-    {
-      "id": "03e96a3ae0f6a323af23",
-      "section": "football",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "excerpt": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:25:37Z",
-      "officialSource": false
-    },
-    {
-      "id": "2b9806351cbd8898165d",
-      "section": "football",
-      "title": "EFL preview: Goodbye or good riddance to 2026?",
-      "excerpt": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:25:13Z",
-      "officialSource": false
-    },
-    {
-      "id": "7a8e81f22887d72ca529",
-      "section": "cricket",
-      "title": "Stokesian Sonny shows he can handle the heat",
-      "excerpt": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:06:37Z",
-      "officialSource": false
-    },
-    {
-      "id": "28d1fc357e9e74a70f3d",
-      "section": "world",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "excerpt": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:00:14Z",
-      "officialSource": false
-    },
-    {
-      "id": "e52bf9ee26aef31fd266",
-      "section": "immigration",
-      "title": "New Tax Rules: H-1B Families Could Lose Tax Credits - M9.news",
-      "excerpt": "New Tax Rules: H-1B Families Could Lose Tax Credits M9.news",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YeERwb21Tbm8tS1FFd05vV2ZTNko2QnZUTlBsRDZqRXVxMkhLdjMxdUdzamZBYThtN1dIRTdnQXAxSHIteGM2dFVpcVJ5V2hvLW5qR2diaUV5S0xsNG8zMEN3NDViSXFib2FCWURxTDdVa3hnRl9mUkNXWE45b2fSAYQBQVVfeXFMTWxQVFFlbWlYX0FKaHlwbTBnWkVMOV90SWo5TWpvV2RETUxQT1d1VTY0U29hTk0zcThBbDNpcFZmQWdKeU1EYm1UMWJWdkpkamV0UjJENlp5d0xDeVBPTU5vMTV5MmxyM1ZjRWZqXzFTSnJPNEdfQkxOeUtsVFQ5Z0tqV3N4?oc=5",
-      "publishedAt": "2026-12-28T18:44:07Z",
-      "officialSource": false
-    },
-    {
-      "id": "a91dae098541a2626f81",
-      "section": "immigration",
-      "title": "Mercedes F1 2026 Report Card: Back on Top - Autoweek",
-      "excerpt": "Mercedes F1 2026 Report Card: Back on Top Autoweek",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNem1lUWNzR0F2UGdIYnVoYVBLdlNZaUxLdERoWG90a3NUWlo5THdXYllpWmQ5VjJOa0swdnp5djhiV21xTFl4T2IzUGppT05SUGViZ2FBWjJ4ZGcwbldrU25oWmk4ZXQ5SGZsQlJxTEZaR3UyMEs5LTNIQVd3WDJlNjJJaUg0dklGUGRYaVlUTEMxdXFHUzlheg?oc=5",
-      "publishedAt": "2026-12-28T18:43:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "14abfa2c1e699bba1d24",
-      "section": "immigration",
-      "title": "UK Sets Financial Requirements For Nigerians Seeking Student Visas - LEADERSHIP Newspapers",
-      "excerpt": "UK Sets Financial Requirements For Nigerians Seeking Student Visas LEADERSHIP Newspapers",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHpmQWpWdTVzbWo2V3RuMVItVmZ2eXNsNnJvS21TZEZtNFhrVm5fVmFZcG9QQTdMcEtWcWtnU1M1N3ViblVxVzR4eWtlR1I0SVVPLXo3WWtLVTZVX0pJdzl6a3VFNXpNQjA2YzN5Mndyc3doajduTGJzaUM3c2QwanQ4SlE5ZkhBbktvV1FzWEw4dVk?oc=5",
-      "publishedAt": "2026-12-28T18:30:22Z",
-      "officialSource": false
-    },
-    {
-      "id": "334efa263ae1b3c570a6",
-      "section": "football",
-      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-      "excerpt": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T17:40:29Z",
-      "officialSource": false
-    },
-    {
-      "id": "03a243751a206fe90f2c",
-      "section": "technology",
-      "title": "Why zombie-ant corpses linger longer",
-      "excerpt": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "publishedAt": "2026-12-28T17:05:07Z",
-      "officialSource": false
-    },
-    {
-      "id": "6e6245f220ebace40e67",
-      "section": "f1",
-      "title": "Horner in the running to be Ferrari team boss",
-      "excerpt": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T16:25:32Z",
-      "officialSource": false
-    },
-    {
-      "id": "fadcc89ce9be55e4c737",
-      "section": "cricket",
-      "title": "Brilliant Bedingham leaves England needing history",
-      "excerpt": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T16:06:35Z",
-      "officialSource": false
-    },
-    {
-      "id": "4ce32e5154aa2fd7a960",
-      "section": "technology",
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "excerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler,…",
-      "source": "GitHub Blog",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "a8a5b10d9ee9313f471b",
-      "section": "technology",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "excerpt": "So far, no details on what's gone wrong, or schedule for restoring access.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "publishedAt": "2026-12-28T15:13:05Z",
-      "officialSource": false
-    },
-    {
-      "id": "e0e31a33b9d63fc92823",
-      "section": "world",
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "excerpt": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T14:47:15Z",
-      "officialSource": false
-    },
-    {
-      "id": "1230963a3b548864a123",
-      "section": "us",
-      "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
-      "excerpt": "Crowds gathered overnight in Miami's Little Havana neighbourhood.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T14:45:48Z",
-      "officialSource": false
-    },
-    {
-      "id": "a562a9fc46c6af53c8a2",
-      "section": "world",
-      "title": "Why has the US launched an attack on Cuba?",
-      "excerpt": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T14:19:07Z",
-      "officialSource": false
-    },
-    {
-      "id": "341679192bd1b8ebb838",
-      "section": "technology",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "excerpt": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "publishedAt": "2026-12-28T14:00:34Z",
-      "officialSource": false
-    },
-    {
-      "id": "0dedfcf6a7e464994fe2",
-      "section": "technology",
-      "title": "2026 was the year that AI changed security forever",
-      "excerpt": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "publishedAt": "2026-12-28T13:00:38Z",
-      "officialSource": false
-    },
-    {
-      "id": "ec64a579361922cd5166",
-      "section": "world",
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "excerpt": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T12:07:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "1265a94f1eed19cd23a2",
-      "section": "technology",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "excerpt": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "publishedAt": "2026-12-28T12:00:05Z",
-      "officialSource": false
-    },
-    {
-      "id": "86927aa3d9988afa9590",
-      "section": "india",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "excerpt": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T10:58:53Z",
-      "officialSource": false
-    },
-    {
-      "id": "48d69c3eb7a8a6c765bd",
-      "section": "india",
-      "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-      "excerpt": "Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T10:32:44Z",
-      "officialSource": false
-    },
-    {
-      "id": "3e32b5646a69330d0176",
-      "section": "world",
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "excerpt": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T09:35:35Z",
-      "officialSource": false
-    },
-    {
-      "id": "f01d57784a675755722d",
-      "section": "cricket",
-      "title": "England call up spinner Leach for third Test",
-      "excerpt": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T09:00:58Z",
-      "officialSource": false
-    },
-    {
-      "id": "2fedaa9400d17985b4a7",
-      "section": "immigration",
-      "title": "F1 experts predict the biggest disappointments of 2027 from McLaren to Isack Hadjar - F1 Oversteer",
-      "excerpt": "F1 experts predict the biggest disappointments of 2027 from McLaren to Isack Hadjar F1 Oversteer",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU25mLXZiT29WNWV0Nmc3Zk5JRy1fZHNndEhhSEFzb0JEeThtQlZrZDFZR2N3TGFZcks3V3BiX1FCX3NSZVV1Ry1ycVE5LU1UV2s5Ymd6YUFpNll3b3RIejlBMmJ1R0NYcS1ZbTJ0alF0SW9XQWUyOXhCZTFoV3hTeGxxVGtTV1AxVlcwWmFIdlV6aHdfTnVpNWktV2lIb1ducTNzMkFJcDBZRERvVVFJbS1acVJVSVFGbS0yZWdn?oc=5",
-      "publishedAt": "2026-12-28T09:00:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "6263e927d1d273a53b76",
-      "section": "us",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "excerpt": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T08:29:23Z",
-      "officialSource": false
-    },
-    {
-      "id": "4e13a214b349e964c81c",
-      "section": "immigration",
-      "title": "Juan Pablo Montoya says Fred Vasseur's leaked working schedule at Ferrari factory 'explains a lot' - F1 Oversteer",
-      "excerpt": "Juan Pablo Montoya says Fred Vasseur's leaked working schedule at Ferrari factory 'explains a lot' F1 Oversteer",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTE5YTy1DN2ZmU0t2UmIzTEpVX01YdndFcVh3bkNrTDRsSFRubGVtUVgxejdRZ3hrMTM5NTI3d0tzdjNHMXBYcHctX0taWDRxc3MyenlYSkcxQTEzWkZxeTMtcXV6NEF2WEtNdUtVakZFQXZxc1FzLWNQQ2FvbmNGdEFqLVFxTkFYMGpZLTFwSFJiSkVyYWFhUDdFYzdXOXB2dkY4ZHNyeGNEa3lSSlM4QkNTMVlfSnlndnRmVE5EeTI5Z2lLXzRfQQ?oc=5",
-      "publishedAt": "2026-12-28T08:00:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "ba743c53cf1479e9ddb4",
-      "section": "immigration",
-      "title": "Sen. Andy Kim bill would let foreign students seek green cards on F-1 visas - Bushwick Daily",
-      "excerpt": "Sen. Andy Kim bill would let foreign students seek green cards on F-1 visas Bushwick Daily",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0p2U1N5R19JYzV2RGlHOWViSk1hVFdocWs4U1AwWlRxMjBNU2N5Z2hpY2o2YVVINV9ia1ZCVTdHV3JqbVhVSTJCXzg0YXBkeC1mX0tsVXYyN1FGTEJPMVlFZ1drNnRTOXFIY29RdHVheHQ0OGRYMXFJc0tRRzJUOWNoVGJBQzZNd2lHcTViV3lZVnRjZlVvUURYcGZ5SWpYTHNZem15X0M3Zw?oc=5",
-      "publishedAt": "2026-12-28T07:34:07Z",
-      "officialSource": false
-    },
-    {
-      "id": "c324f4808337d4d9c291",
-      "section": "technology",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T03:37:58Z",
-      "officialSource": false
-    },
-    {
-      "id": "cd0b26629de9e144238e",
-      "section": "india",
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "excerpt": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T00:20:31Z",
-      "officialSource": false
-    },
-    {
-      "id": "f47567dab1f9744c4ebe",
-      "section": "india",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "excerpt": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T22:37:54Z",
-      "officialSource": false
-    },
-    {
-      "id": "a6dba3b430e94e2fbf7c",
-      "section": "us",
-      "title": "US northeast braces for another powerful winter storm",
-      "excerpt": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T22:04:40Z",
-      "officialSource": false
-    },
-    {
-      "id": "c2be5fe167461d8e9c25",
-      "section": "us",
-      "title": "Trump says he plans to ban US cash transfers to Somalia",
-      "excerpt": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:44:15Z",
-      "officialSource": false
-    },
-    {
-      "id": "476645e9c8849b74013d",
-      "section": "cricket",
-      "title": "South Africa apology after Markram's bat hits fan",
-      "excerpt": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T17:50:43Z",
-      "officialSource": false
-    },
-    {
-      "id": "65b8241cddf65da554fe",
-      "section": "cricket",
-      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-      "excerpt": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T16:40:12Z",
       "officialSource": false
     }
   ]
