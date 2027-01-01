@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:55:25.832458Z",
+  "updatedAt": "2027-01-01T09:45:57.124280Z",
   "retentionHours": 48,
   "sections": [
     "immigration",
@@ -14,6 +14,176 @@
   ],
   "articles": [
     {
+      "id": "9d1e9da4fdcd995167cc",
+      "section": "football",
+      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+      "excerpt": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T08:50:27Z",
+      "officialSource": false
+    },
+    {
+      "id": "dc3380d9f2e0a74cf044",
+      "section": "football",
+      "title": "The key player who never gets Wrexham headlines",
+      "excerpt": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T08:25:39Z",
+      "officialSource": false
+    },
+    {
+      "id": "174385392d9621a8f14d",
+      "section": "india",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "excerpt": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T07:50:49Z",
+      "officialSource": false
+    },
+    {
+      "id": "e683747af9ea2d330d02",
+      "section": "us",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "excerpt": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T07:43:07Z",
+      "officialSource": false
+    },
+    {
+      "id": "759557194f5026d313be",
+      "section": "world",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "excerpt": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T06:13:43Z",
+      "officialSource": false
+    },
+    {
+      "id": "15372f75db46864ebf1d",
+      "section": "world",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T04:10:27Z",
+      "officialSource": false
+    },
+    {
+      "id": "8b578f75cf3c4ecdcace",
+      "section": "world",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "excerpt": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T02:52:11Z",
+      "officialSource": false
+    },
+    {
+      "id": "fcc0d6379d447071f268",
+      "section": "immigration",
+      "title": "HSI Criminal Arrests Top 59,000 in FY2026, DHS Says - immigration-analytics.com",
+      "excerpt": "HSI Criminal Arrests Top 59,000 in FY2026, DHS Says immigration-analytics.com",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4X3NPa0tBN0pucTdVVHVscm9qTGFYTWI4S3ZuZ1BpdWVwb2ExVjRHZ3NERkxfcmdEbDZvZ2tQaFNJQUttZldlMkdlMkZIVW1LdjlkVHJObFZWS25VSTRfcUhoV1Y4LVBwRjFEaGZyM0UzeWF6dFl1clp2RFE1UQ?oc=5",
+      "publishedAt": "2027-01-01T02:48:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb",
+      "section": "us",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "excerpt": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T02:43:08Z",
+      "officialSource": false
+    },
+    {
+      "id": "2398f0000f357dd362e9",
+      "section": "us",
+      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+      "excerpt": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T01:46:16Z",
+      "officialSource": false
+    },
+    {
+      "id": "f5c3bd0675389c9ed805",
+      "section": "world",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "excerpt": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T01:08:55Z",
+      "officialSource": false
+    },
+    {
+      "id": "80bc4c512f3bb8e8c958",
+      "section": "world",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "excerpt": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T00:38:44Z",
+      "officialSource": false
+    },
+    {
+      "id": "1255a332c744b92e6eee",
+      "section": "cricket",
+      "title": "Sixers beat Renegades by one run - Big Bash scorecard",
+      "excerpt": "Latest scorecard as Melbourne Renegades face Sydney Sixers in the Big Bash League.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "officialSource": false
+    },
+    {
+      "id": "3ca32e5e4dba41471e07",
+      "section": "immigration",
+      "title": "Is Japan's Student Visa System Becoming a Backdoor for Foreign Labour? - Newswav",
+      "excerpt": "Is Japan's Student Visa System Becoming a Backdoor for Foreign Labour? Newswav",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXRnMmNvQkU3UHRqSlFKbWhxUXcwVEVlc1R1ejJPeTBGWjltTXRzemxlVElReDRidTZ3SUNFUTAxbUhscnlfenN5S1VreEszR2x2R0FEZG5jam9sLUVLSm4tQkUtQVIybTItWUd6Z2tOM2NJZUZ5dmR6dWI1YTFZM3BmRjZXc2VVcERmLTIzNktweEtHWkU4dDFWNVM5bVY1Mk9icFlKbW9kaV9sWFlB?oc=5",
+      "publishedAt": "2026-12-31T23:30:14Z",
+      "officialSource": false
+    },
+    {
+      "id": "09cd5a3f829a0eda92c9",
+      "section": "world",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "excerpt": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T22:01:34Z",
+      "officialSource": false
+    },
+    {
+      "id": "3461cff3f5e5c4508760",
+      "section": "us",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "excerpt": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:12:28Z",
+      "officialSource": false
+    },
+    {
+      "id": "7f0306afe8793d1ce55b",
+      "section": "world",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "excerpt": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:09:02Z",
+      "officialSource": false
+    },
+    {
       "id": "a7300c891dedfe89bbdc",
       "section": "football",
       "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
@@ -26,8 +196,8 @@
     {
       "id": "4ac98e53006750fd798b",
       "section": "world",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other…",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T20:15:31Z",
@@ -74,16 +244,6 @@
       "officialSource": false
     },
     {
-      "id": "f07a8e33ca9e605fd6bb",
-      "section": "us",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "excerpt": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T18:59:27Z",
-      "officialSource": false
-    },
-    {
       "id": "ada96f44d1c571ea7cf8",
       "section": "india",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -94,6 +254,16 @@
       "officialSource": false
     },
     {
+      "id": "341cd2756d5e523bc205",
+      "section": "world",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "excerpt": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T17:51:20Z",
+      "officialSource": false
+    },
+    {
       "id": "385912bb3a9dec8c25db",
       "section": "football",
       "title": "Football Daily",
@@ -101,16 +271,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T17:26:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "2398f0000f357dd362e9",
-      "section": "us",
-      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-      "excerpt": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T17:09:55Z",
       "officialSource": false
     },
     {
@@ -154,6 +314,16 @@
       "officialSource": false
     },
     {
+      "id": "012d82624536696e800e",
+      "section": "immigration",
+      "title": "LEGO F1 Collector's Pack 66839 Guide: All 11 Cars, Piece Counts and Pre-Orders - stupidDOPE",
+      "excerpt": "LEGO F1 Collector's Pack 66839 Guide: All 11 Cars, Piece Counts and Pre-Orders stupidDOPE",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGVHZWZIZzVReEFpY3M0c0dzdVVGU205U2ZiMEc4MHVieDgzV0Z5SGt5SFNGcWlHN1liRE5RS3EtT1JzamFFVV9XU1A2aklOcHRVeXZteHpjQUwzek9ZZnhyY3NKX0VzWlhYTXdOUzlOUXNmbnNFMTRWWkZna2FGeGsyRXA?oc=5",
+      "publishedAt": "2026-12-31T16:13:42Z",
+      "officialSource": false
+    },
+    {
       "id": "b4b98bf9ceba829bc74a",
       "section": "football",
       "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
@@ -161,6 +331,16 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T16:07:04Z",
+      "officialSource": false
+    },
+    {
+      "id": "2b038ccf4799275358e2",
+      "section": "immigration",
+      "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release - Motorsport.com",
+      "excerpt": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release Motorsport.com",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjJscHcwUWJWSEp1VDRNRUFmLVhQNmZFNUFVNkdVYkRTQ2ZKNjZReFo2bGl4YlVOU1lhaGdmc3g3enpKUHczOFZTV2xIM243bUItSEVHclhzN0ZRM3BEYzNGd3pFOWVwVnFxYjl6LVlUTUFqQkpmNmx3emhoMklPZ2tLVGF1QnlJbVlfRjR4dEZHVDQ3V0ZzYWxFU1lubmZIYzA5ZHpxdENBSHJGN2tEUQ?oc=5",
+      "publishedAt": "2026-12-31T16:00:03Z",
       "officialSource": false
     },
     {
@@ -204,13 +384,13 @@
       "officialSource": false
     },
     {
-      "id": "b934ba1111d50edaad32",
-      "section": "football",
-      "title": "EFL preview: New year, new beginnings?",
-      "excerpt": "BBC Sport highlights five things to look out for in the first round of EFL fixtures in 2027.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T15:05:56Z",
+      "id": "b929df0f6ba2eab4ed24",
+      "section": "immigration",
+      "title": "Australia to require new visas for international students switching institutions - Punch Newspapers",
+      "excerpt": "Australia to require new visas for international students switching institutions Punch Newspapers",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUZwYVZEOEx6bEhMNWNLLVVFYkM5a216REk0c2JONG40Uy1qdjM3Z3YxR2NjZnBrcnBJVU5ITGZ1Z21FV2xraWJlYk9taXh2aWV6WHhhR3NQZm9nSmF0d1BUNFFHZFc1X0JjLWNjWGNfV3JiSTVCTm1KQUpHS2hZcV9WZXJYbEVROVNudFZHVms2d3JFd2FuVGtIVU5jbFItQkww?oc=5",
+      "publishedAt": "2026-12-31T14:50:28Z",
       "officialSource": false
     },
     {
@@ -220,17 +400,7 @@
       "excerpt": "Max Verstappen reveals what got him 'hooked' again in extraordinary F1 retirement admission Motorsport Week",
       "source": "Google News (aggregator)",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdERGZTZWbHlwMVVMYkVQekdabTk3dHZHSnVhcmpucDYyMGdBZnNiaEZLYmVWeFNWNVF0ZlIwdDN1NEFmbXRodWlHeUpmaU1LUG9YTERzOVk5N0pjSUFyU18teTdIejJvRFZ2QzViemE2QlZhUjlubFltT0JUbThoTQ?oc=5",
-      "publishedAt": "2026-12-31T14:33:48Z",
-      "officialSource": false
-    },
-    {
-      "id": "b17eedfe2dcb5bfe9737",
-      "section": "immigration",
-      "title": "Australia to require new visas for international students switching institutions - Punch Newspapers",
-      "excerpt": "Australia to require new visas for international students switching institutions Punch Newspapers",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaU1p1VlBXTXJTbVJCVjZOLVFMTWpaMTRyMGxnN29FTVFLWmlfU3hqREY1Ynd4WVQyV1NNa2lXT2dwQTRfdHpoZE9xQ21Nd21XcFdz?oc=5",
-      "publishedAt": "2026-12-31T14:32:50Z",
+      "publishedAt": "2026-12-31T14:34:14Z",
       "officialSource": false
     },
     {
@@ -241,16 +411,6 @@
       "source": "Google News (aggregator)",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXZxbnZwa2NfTWNkOUlwMXRDM0paTjhDX3hiaG92eGE3XzFSMTFqWUtQcTNwdGswUmRva3l5QmdIZjNfcDBxWGVMUFZ0bXRnbV9IbXMyT2ZwS1BmTTNNd3I0cEpHRXVnTjItQ1B5VExCM0NOQ3EzeS1DdjRzMWc2empyOXh3Um15N2phSU8yMk1FdVZwYnVDMlhRYmlKMmNYNENjSjA5OFlEZ0loeGQtR0lyMUszTVRPVWx5dE1ZdW9BLURiOGI2SDJadmc?oc=5",
       "publishedAt": "2026-12-31T14:13:58Z",
-      "officialSource": false
-    },
-    {
-      "id": "6410777621f0fc5d530c",
-      "section": "football",
-      "title": "Farke signs new Leeds deal until 2029",
-      "excerpt": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T13:59:50Z",
       "officialSource": false
     },
     {
@@ -294,6 +454,16 @@
       "officialSource": false
     },
     {
+      "id": "8788c06764dab9874f43",
+      "section": "immigration",
+      "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs - Motorsport.com",
+      "excerpt": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs Motorsport.com",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjNKSUtYNzlvVTdTS0laN0pmWTA3ekdmME9LT21ULXR2bEtscjEyVkpzb2xuam5hRldmdFR5bnE1aU4wV2xpdHg4TDJXY2hUUWo0eEtycDJPcU14VFdHLXpmTWs1ZzNfMmFVZlFUT0FvNlA0S1k3dzM1LVBLZVFuY1lBTTRLOVBGbDdWNUkyZWRVMndxWHduVllGLWVlSEI5b3g2ZWVGSmc5a2dlVndkSFVlaEE?oc=5",
+      "publishedAt": "2026-12-31T11:50:40Z",
+      "officialSource": false
+    },
+    {
       "id": "26086b128fc0d05d4ffa",
       "section": "world",
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -334,33 +504,13 @@
       "officialSource": false
     },
     {
-      "id": "0173cf46ed369237efd5",
-      "section": "world",
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "excerpt": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T10:26:02Z",
-      "officialSource": false
-    },
-    {
-      "id": "a3023d75828d083c9e79",
-      "section": "world",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "excerpt": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T10:11:44Z",
-      "officialSource": false
-    },
-    {
-      "id": "3461cff3f5e5c4508760",
-      "section": "us",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "excerpt": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T08:35:33Z",
+      "id": "0062966d72bf616fed71",
+      "section": "immigration",
+      "title": "Wallace and Gromit creator and F1 champion get U.K. New Year honors - NBC News",
+      "excerpt": "Wallace and Gromit creator and F1 champion get U.K. New Year honors NBC News",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGRGVEJDX0RJaFZ0MHF4VGlmeFhvN1Z4U2JWNzBlb3h0MnNzWFZmak5FRXVWWUVOUmhDMWhFOHZ1U0hqU0I0Sk5XNVRidjczdGlrUUcyVXNHSENRYml6T2t6ekVOLVZZZm12LTB2QXFSeVp4aEpkTmVpMEpRUm9NWkNRZllOQkRGVVNVZ2NqNzhta2lZeGRoX1hfYmw3QjNmSTJaUDlMVHBYVVVrYWtyNHRIQQ?oc=5",
+      "publishedAt": "2026-12-31T08:56:43Z",
       "officialSource": false
     },
     {
@@ -371,16 +521,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T07:20:23Z",
-      "officialSource": false
-    },
-    {
-      "id": "4f400812df89e81c8678",
-      "section": "world",
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "excerpt": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:48:52Z",
       "officialSource": false
     },
     {
@@ -395,7 +535,7 @@
     },
     {
       "id": "2439b1307edcd9846891",
-      "section": "world",
+      "section": "technology",
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "source": "BBC News",
@@ -414,16 +554,6 @@
       "officialSource": false
     },
     {
-      "id": "2ab9f93400bc54ef332b",
-      "section": "world",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "excerpt": "The latest attacks have drawn condemnation from countries around the world.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T01:16:09Z",
-      "officialSource": false
-    },
-    {
       "id": "373fb274a7a260e9fdc0",
       "section": "cricket",
       "title": "Stokes leads way as Strikers beat Stars - Big Bash scorecard",
@@ -431,26 +561,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243265?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T00:00:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "db169d26f51d13603f69",
-      "section": "immigration",
-      "title": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season - Legal 500",
-      "excerpt": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season Legal 500",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzZVUG16UHBRc3N1dFJseXNrc0swbGZmcjNtVzJucmJFXzZRaG1pdmZNU1dNY0ZkaUd3WkdscktYZUZvUUY0NkNRbXY0bWlmSlFEekZfeW1UcUw2MGozZmpMbG5hNjMzUUdJVUgtLThOem1JMDhNNW5tQ2RWQnRQSXhZUENSYnNwa1hTdEV5QS15V2hQQU1KU08tVzlFQlkwRkwyc2NvWkRZa2ZwNVYzZVBaNDN0aFZNVGp0TzhmN1g1ZzNRQmFBS2dB?oc=5",
-      "publishedAt": "2026-12-30T23:28:59Z",
-      "officialSource": false
-    },
-    {
-      "id": "74d02fc86d43372f24f4",
-      "section": "immigration",
-      "title": "H-1B Wage Levels Rise On February 9, 2027: What Employers Can Do Now - Legal 500",
-      "excerpt": "H-1B Wage Levels Rise On February 9, 2027: What Employers Can Do Now Legal 500",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0VIMUtOMU9qc3EycFptOTZIdERCTnZDbk9ZMGJYeWt2UUV5YWp0dHVyMW5ZQzhUZHQ2ZHBHYlZ6d0d1aVdwVUZzek5CWEExaTctbWhJRkFFYzQ5cUlscXE2R3EtZV9yZTBFUHdGdWhGRFJpZkV3bldRSTZIUzFQdml6Zm9kR3R4OXVTdEpJR1ZucDd6Wk9qWTQtTGNieVVSeEF5dmltcXRfbzNqeFNPbWlJa3lZcEVXbUJoM2xkeXRGVkVqdW9zWUVn?oc=5",
-      "publishedAt": "2026-12-30T23:18:58Z",
       "officialSource": false
     },
     {
@@ -504,16 +614,6 @@
       "officialSource": false
     },
     {
-      "id": "e49c3c7e056c59282078",
-      "section": "immigration",
-      "title": "Indian student who claims to have got admission into University of Texas Dallas asks why her F-1 visa was - The Times of India",
-      "excerpt": "Indian student who claims to have got admission into University of Texas Dallas asks why her F-1 visa was The Times of India",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQSzJMT19uTGpmMlFrZk1yVDU4QzhkNHNIYWZCVGdOck5EVlpQYzZJbmxpenZlSjZKV0V0UzNuQ0ZQVVN4dGg2SFhUTGFEYXVxLU9hSy10VWJscEpuUS00Q0M3YXV3cEpabmQtMk4tZWFyTTVSeTRZTmUwZWxIYWZnQ1czSGNkdDBEQkxUdExLczlIajltVlVYVExFWERQaWRtdUJqVVNwOTRwd1NYcm5Gb3E4Qkx6Z0JpWEpqdEVIVmZKamV2R0pzRUlTeks1dWFma0J3anROY0NTWXVSdmNXN0Y5UG1rRmNLOUZ1anJvYUR5Z281QXZMVk5QQXZTbTdrLXlWSzFWWUtwUGVEdndON01iSTBmSkh4RVhuTWVlVTZQUnBnZGE2U2swRFAtVUVXSW41eVBSQkVaTXJXcUNyX3lfQ3VJcUU5bFRmNk9Bd2dsOVXSAdgCQVVfeXFMT3RGV093c3FhclpBcGVJejM5bEI0Q2lqQmpxMVFab1Z4X2tNMUp5cGl4R1h4TG5aN1ZuSjRWdVVEeVpnTTVZTmZMYW5NRVUta2R2ZTFva0N3c0VmeW9IRnUtWDFfTVJnZWZrYjlQT3FHNTB2LWRfdk1JOXpPSjNuOTVDMGNvOFpqbjBYaU8tYkdOTHh3SEwxOHBsRGRJNzAwRU1Oc2dxbWg1aHE5b0ZEaS1vSTN3SzJlcm9jdjhNa0llLVhwdzVKMmhQRlNoN1BVSEIzcmN5SVZWeXVjWnBMRDAweG9PcVRlbllRSW9KR3ZEbTJDeDBSeGF4cUNwZFkzMXZVMTZfZlVYekRWRjQtckhFRW5NMmhUNDY0R3pjSjAtV2YwQ0o2SmxkQTZRVkpxREU2S0FLOGFoeHprR0U0dV9XZE45WGVsLVZETUlWTHlfRWEzNEFzUjQ?oc=5",
-      "publishedAt": "2026-12-30T20:14:00Z",
-      "officialSource": false
-    },
-    {
       "id": "868c8629587b9d9c32af",
       "section": "technology",
       "title": "The Trump Administration doesn't have a science policy; it has four",
@@ -524,56 +624,6 @@
       "officialSource": false
     },
     {
-      "id": "211fcc62cc83e8a2d95b",
-      "section": "us",
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "excerpt": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T19:59:03Z",
-      "officialSource": false
-    },
-    {
-      "id": "88aa0a374d2076340d4f",
-      "section": "world",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "excerpt": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T19:17:46Z",
-      "officialSource": false
-    },
-    {
-      "id": "227353d98591a2fc2895",
-      "section": "world",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "excerpt": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T18:49:24Z",
-      "officialSource": false
-    },
-    {
-      "id": "25cc17e5865661a5d585",
-      "section": "immigration",
-      "title": "Top News Audio Briefing | 31 Dec, 12 AM: India Delimitation, AI Jobs & Student Visa Woes - The Times of India",
-      "excerpt": "Top News Audio Briefing | 31 Dec, 12 AM: India Delimitation, AI Jobs & Student Visa Woes The Times of India",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM0MzVmE4d0w0Q3RiazJKaUFSeVJqbkxVSm9EdWdNVG50NmRhUmVwX3VMT1RHSUo1Z0FVTGJBN2pSVmJjZThja0txWmhyNF9nbVhibnI1cmM5RjlFZ0VpSjNyd0tucC1nNzY4UFR5MGZSY0pvWHdKc05MR3N2Q084UUxCOENvRFBsRl8xa2hWV1VJcHc2SHpoQUhjNWRPVTItVm5kOFNyaHpxOThhS1V5QXVlN2R2Zm5LSU02SXljUzdLN2g0aGJpdUJudlN3WnJIRk84RmRIbVVoRkI3NXVNQWVfQzJyN2JkakHSAe8BQVVfeXFMT2JpSUNHQkgwNzFNYTd4cjRGLWkxZTBvZk5FMGhkZWMzQ2FDaDdPUWVsbjJPVzQ1WllHUTdfMFpyRkhCSU9ZRnU1TUxWc2E1cm5mU0JqV3Z2U0h0OHlIdHdEWmJzdDh0cmJMNHBIdGswanR0SmpUWXB4b2RWOWZEQjN0SFZvNmlleFNuSGxDWnlLTE1nLUI0R2I5TnhWdmFpb00zdmQycE1mUUJSVFZBZjVjclVhRTRUY1I1enN4QkpKTjFPNEZ0NTJVWUZTc1ZIM2hCUEhXTXZ3Nl9vbWJkcjVPVHJ1TFpZbG1aLTFLVTQ?oc=5",
-      "publishedAt": "2026-12-30T18:35:04Z",
-      "officialSource": false
-    },
-    {
-      "id": "dc2ae66d24accc4d79bc",
-      "section": "world",
-      "title": "Ukrainians hope for respite ahead of new year ceasefire",
-      "excerpt": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T18:33:47Z",
-      "officialSource": false
-    },
-    {
       "id": "0ff38052c510a7178c4e",
       "section": "technology",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -581,26 +631,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T18:02:06Z",
-      "officialSource": false
-    },
-    {
-      "id": "302e73bcda0f7a17b86b",
-      "section": "immigration",
-      "title": "February Visa Bulletin Update: USCIS To Honor Dates For Filing For Most Categories Next Month - Legal 500",
-      "excerpt": "February Visa Bulletin Update: USCIS To Honor Dates For Filing For Most Categories Next Month Legal 500",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbjdoenBkYjh5NHllVnJpTl9FRFlQQmh3THNRTDAyU1hQU1A1cFNRSC1VTlM5MWwwUGtMb2pkTVBacVpHeWNSeWhrUEpKdDBpTkZlUGtrMnYyR2xRNWo2V2p3ZWcxU0FjZUYxb1haLWY4TlBmRjd4UGluYzFiczRTZlY5WHJxY3JjV055dzFoME16NVN4MTBpRVVTNkt1V05qcnhES3RfeUNGQjlPRGZnank3aHU4UjktU3VLWWNlaVIxX1dwQVhuU05iVDlrWEtfZldhX1phYW5Memw0MS1wSmMwUzBudUNfWVR1Qw?oc=5",
-      "publishedAt": "2026-12-30T17:28:58Z",
-      "officialSource": false
-    },
-    {
-      "id": "91431784a88648013071",
-      "section": "immigration",
-      "title": "Indian student appeals to US Ambassador for: What applicants need to know about the changing F-1 visa process - The American Bazaar",
-      "excerpt": "Indian student appeals to US Ambassador for: What applicants need to know about the changing F-1 visa process The American Bazaar",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTRXNUozeUloZXl3QVhqbVBoZWJXTmRuaEdWSWsxTHotcU4tOGw3bzEzU2xuU1ducW13dzZqbGgyM2g1UUpPWjZod3lRZUQ1bkthdy1EemZxRC1GRnJBRS1UdGlJVm1OX3M3TktSSUJMcXBaUlhiWk9ZTkU5Qy1mZk45TEN6ZDk1akVmNnRudGJCaTBmSGR5b2tsVQ?oc=5",
-      "publishedAt": "2026-12-30T16:26:28Z",
       "officialSource": false
     },
     {
@@ -631,36 +661,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T15:16:28Z",
-      "officialSource": false
-    },
-    {
-      "id": "43df610a2608fcd6f897",
-      "section": "technology",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "excerpt": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "publishedAt": "2026-12-30T13:00:27Z",
-      "officialSource": false
-    },
-    {
-      "id": "16f2dc32c9856479e739",
-      "section": "cricket",
-      "title": "England to discuss moving Root & Brook up order",
-      "excerpt": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T12:00:07Z",
-      "officialSource": false
-    },
-    {
-      "id": "da75935d44115504efcc",
-      "section": "technology",
-      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "excerpt": "One court after another rejects claim that sports event contracts aren't gambling.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "publishedAt": "2026-12-30T12:00:04Z",
       "officialSource": false
     }
   ]
