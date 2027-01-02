@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:19:51.403958Z",
+  "updatedAt": "2027-01-02T09:07:40.969624Z",
   "retentionHours": 48,
   "sections": [
     "immigration",
@@ -13,6 +13,226 @@
     "f1"
   ],
   "articles": [
+    {
+      "id": "35686b5c829f6a4ad83c",
+      "section": "world",
+      "title": "Smokejumping and other unusual career paths to new US Congress",
+      "excerpt": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T08:45:58Z",
+      "officialSource": false
+    },
+    {
+      "id": "0c5681c962db15ac494a",
+      "section": "us",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "excerpt": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T08:23:17Z",
+      "officialSource": false
+    },
+    {
+      "id": "e60b0ab2184261ce7d30",
+      "section": "world",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "excerpt": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:53:12Z",
+      "officialSource": false
+    },
+    {
+      "id": "64d421b7d13a8f13ea6d",
+      "section": "cricket",
+      "title": "The sidearm men - meet England's secret weapons",
+      "excerpt": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:41:20Z",
+      "officialSource": false
+    },
+    {
+      "id": "869e4d6254b272668f28",
+      "section": "football",
+      "title": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:37:08Z",
+      "officialSource": false
+    },
+    {
+      "id": "cb1f8b63c2c23e63f073",
+      "section": "football",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "excerpt": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:33:31Z",
+      "officialSource": false
+    },
+    {
+      "id": "e1569df8138c7365f5c8",
+      "section": "world",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "excerpt": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:01:22Z",
+      "officialSource": false
+    },
+    {
+      "id": "9bf72544b5d2c24b190c",
+      "section": "immigration",
+      "title": "US F-1 Students Warned: Even Unpaid Work Could Create Visa Problems - Tupaki English",
+      "excerpt": "US F-1 Students Warned: Even Unpaid Work Could Create Visa Problems Tupaki English",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzhxcjZ1bE9RVENHSTQyMVZMMldLX3k4Y0ttSnFfaDMzdlpESm9PQUZjQk9FaWNTaU1RaWtyT0ViNDMwYUp5aWR0M2VQcWJ5NTRhRTNDLUFhRy1SN0ZwV25CN2liN3ZwTGotRGhvLUV5YnJiSUptZW13a2RWdUVxanJhN1hXeWo3djBOcjhMVdIBlAFBVV95cUxNLXhWaXowQkJjUWZ5ckFWM3pLV19CdmxTRHBtMFNudnI4WVhlMWtoYkw1d2ROUlZlaEdqZkREQ001RElQYVhyU1ozbGxBNnFnNlJTQ1VSOV9uT3k4MjZpVWdUNWZ0ZkFpblg1bVdmcGFPWEpBN3ZJQjlzQlB3RVRLZnZ1UWNGNEpBNE9JZExZVWtBY0R2?oc=5",
+      "publishedAt": "2027-01-02T04:56:26Z",
+      "officialSource": false
+    },
+    {
+      "id": "d197ae576e89403cbe0b",
+      "section": "immigration",
+      "title": "Employers Urged to Review H-1B and L-1 Visa Compliance Ahead of 2027 Wage Increases - NepYork",
+      "excerpt": "Employers Urged to Review H-1B and L-1 Visa Compliance Ahead of 2027 Wage Increases NepYork",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZDVfVFVWLU1JQVR6akgyVjFsckRPdkpMNmQ4YjFvcjUxOTh5eFN3V0RXUGQwYmZFdFdBQjhpWVdTNFV5RS1NYlAxUmY3NnViRWUzRkJ1V2FHbENZNFNCNm54b3FrTTExX2VpV0FadFRweEtFbXNIcXJpNEV6Mi02bmozd2dLbVY5TDBCQ0hxOW5ZSXRzZEZBWXJyZlBmY2UtZGlPQ0p0RXZxbWZRdE1EejVEMjJFUQ?oc=5",
+      "publishedAt": "2027-01-02T04:14:57Z",
+      "officialSource": false
+    },
+    {
+      "id": "6f7d3211d5f6c543bf0f",
+      "section": "us",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "excerpt": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T03:28:53Z",
+      "officialSource": false
+    },
+    {
+      "id": "6ec283347ebeb2b335d3",
+      "section": "world",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "excerpt": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T02:33:52Z",
+      "officialSource": false
+    },
+    {
+      "id": "86680e51964ad84fdc09",
+      "section": "world",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "excerpt": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T01:47:25Z",
+      "officialSource": false
+    },
+    {
+      "id": "d992d9bcd08b4ba709c1",
+      "section": "football",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "excerpt": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T23:51:39Z",
+      "officialSource": false
+    },
+    {
+      "id": "1ba1599a5846bda42e98",
+      "section": "football",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "excerpt": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T23:17:56Z",
+      "officialSource": false
+    },
+    {
+      "id": "55acb23c51e4b06a2dba",
+      "section": "football",
+      "title": "My family received death threats - Calvert-Lewin",
+      "excerpt": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T23:00:55Z",
+      "officialSource": false
+    },
+    {
+      "id": "9576b14ef7bcdab5ea71",
+      "section": "football",
+      "title": "Everton have been in more difficult positions before - Moyes",
+      "excerpt": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:55:23Z",
+      "officialSource": false
+    },
+    {
+      "id": "db8c7d5757f7a0c2dc8d",
+      "section": "football",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "excerpt": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:46:49Z",
+      "officialSource": false
+    },
+    {
+      "id": "f779cc39a79da93ddbfb",
+      "section": "football",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "excerpt": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:39:12Z",
+      "officialSource": false
+    },
+    {
+      "id": "89d391a8ffe648768e51",
+      "section": "india",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "excerpt": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:23:24Z",
+      "officialSource": false
+    },
+    {
+      "id": "0f1d1b94c6bded7bab47",
+      "section": "world",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:20:53Z",
+      "officialSource": false
+    },
+    {
+      "id": "8b578f75cf3c4ecdcace",
+      "section": "us",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "excerpt": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T21:48:47Z",
+      "officialSource": false
+    },
+    {
+      "id": "20f69254d1781b6cc089",
+      "section": "immigration",
+      "title": "Liam Lawson not looking to end his F1 career at Racing Bulls, eyes move beyond Red Bull - Motorcycle Sports",
+      "excerpt": "Liam Lawson not looking to end his F1 career at Racing Bulls, eyes move beyond Red Bull Motorcycle Sports",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWVCXzNpdlNtQTZFM2VBWXFiZm9CZkY0X2hNeGRKSzM2NTh0ZVFVaXRQV2c5cm9zZ2g0dkVXZVFiMU1uYkRLMEJyeGJRQjlDel9XTmlIYWxsSGZoSzhnaWNIVm5PMmVWRm5PQTNfdkhwR244U1Y1WHZMM2lpRjNqbEgxNWdLMy1qaWxLanhJWEpxeTMya2VSYm0yUjhtdTBoLW5j?oc=5",
+      "publishedAt": "2027-01-01T21:43:23Z",
+      "officialSource": false
+    },
     {
       "id": "157a93b234be8f32d60e",
       "section": "world",
@@ -41,16 +261,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T20:17:58Z",
-      "officialSource": false
-    },
-    {
-      "id": "0f1d1b94c6bded7bab47",
-      "section": "world",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T20:09:27Z",
       "officialSource": false
     },
     {
@@ -124,6 +334,16 @@
       "officialSource": false
     },
     {
+      "id": "253a49fb395f1ee04559",
+      "section": "immigration",
+      "title": "USPS Keeps Losing Documents: Massive F-1 Delays - M9.news",
+      "excerpt": "USPS Keeps Losing Documents: Massive F-1 Delays M9.news",
+      "source": "Google News (aggregator)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zSGdzX2p3RHhxWGF5cjlVM2FOajFBbDFOUHN6Q2ltWGNhbWpUZUVjLU8xQmx4a1plSlgyZ3Z4amVzQWY4SWppbUE1RFU2b0UtWU02d0VmUGFVTlJ6aFpZOU9yd3hNaG83VUZNRlpCbllmUHRRY0U2TlFuMzVDaGPSAYQBQVVfeXFMT2t3VUo0R0wyNjgwNHN1WXMzRTR2cGx6RWdvU0pXbzVhYTZGLXo0N2M2X0UxZDdaX0w3LUlCQ2NYRHpTZlN1TUN6a0JfOUlVQUtaSk9WbzNMV2wwaEVVdGFzMzFSVjZSWG5wRVp1Z2dpV1VSVzYwQ2RBQnNRTFJTbG41M1FD?oc=5",
+      "publishedAt": "2027-01-01T17:11:45Z",
+      "officialSource": false
+    },
+    {
       "id": "4f8e4f7bf4bd086e6e53",
       "section": "technology",
       "title": "Bacterial debris can reset cells' internal clocks",
@@ -141,26 +361,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T16:52:59Z",
-      "officialSource": false
-    },
-    {
-      "id": "8b578f75cf3c4ecdcace",
-      "section": "us",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "excerpt": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:37:30Z",
-      "officialSource": false
-    },
-    {
-      "id": "253a49fb395f1ee04559",
-      "section": "immigration",
-      "title": "USPS Keeps Losing Documents: Massive F-1 Delays - M9.news",
-      "excerpt": "USPS Keeps Losing Documents: Massive F-1 Delays M9.news",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zSGdzX2p3RHhxWGF5cjlVM2FOajFBbDFOUHN6Q2ltWGNhbWpUZUVjLU8xQmx4a1plSlgyZ3Z4amVzQWY4SWppbUE1RFU2b0UtWU02d0VmUGFVTlJ6aFpZOU9yd3hNaG83VUZNRlpCbllmUHRRY0U2TlFuMzVDaGPSAYQBQVVfeXFMT2t3VUo0R0wyNjgwNHN1WXMzRTR2cGx6RWdvU0pXbzVhYTZGLXo0N2M2X0UxZDdaX0w3LUlCQ2NYRHpTZlN1TUN6a0JfOUlVQUtaSk9WbzNMV2wwaEVVdGFzMzFSVjZSWG5wRVp1Z2dpV1VSVzYwQ2RBQnNRTFJTbG41M1FD?oc=5",
-      "publishedAt": "2027-01-01T16:37:07Z",
       "officialSource": false
     },
     {
@@ -254,16 +454,6 @@
       "officialSource": false
     },
     {
-      "id": "c12a09cbcd2bb311b9d4",
-      "section": "football",
-      "title": "Charlton sign former Brighton winger March",
-      "excerpt": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T13:16:30Z",
-      "officialSource": false
-    },
-    {
       "id": "a5d84be6d4e90d76f6ee",
       "section": "immigration",
       "title": "Everything that is changing in F1 for the 2027 season - RacingNews365",
@@ -281,16 +471,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
       "publishedAt": "2027-01-01T13:00:00Z",
-      "officialSource": false
-    },
-    {
-      "id": "f71cd5cbc1739cf40b1b",
-      "section": "football",
-      "title": "We discussed following legends - Maresca on Moyes chat",
-      "excerpt": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T12:50:54Z",
       "officialSource": false
     },
     {
@@ -324,16 +504,6 @@
       "officialSource": false
     },
     {
-      "id": "e0429e562a7255438988",
-      "section": "world",
-      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-      "excerpt": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T12:16:53Z",
-      "officialSource": false
-    },
-    {
       "id": "edf7b9567d1f17402936",
       "section": "technology",
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -341,26 +511,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
       "publishedAt": "2027-01-01T12:00:59Z",
-      "officialSource": false
-    },
-    {
-      "id": "794e4c354d445ab7aad7",
-      "section": "world",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "excerpt": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T11:47:07Z",
-      "officialSource": false
-    },
-    {
-      "id": "b668cc0ba7bf76c605fe",
-      "section": "football",
-      "title": "All done deals from January 2027",
-      "excerpt": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T11:35:03Z",
       "officialSource": false
     },
     {
@@ -404,76 +554,6 @@
       "officialSource": false
     },
     {
-      "id": "0bc7296ec2da5494a9f7",
-      "section": "football",
-      "title": "The surprise contenders in Europe's top leagues",
-      "excerpt": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T09:50:10Z",
-      "officialSource": false
-    },
-    {
-      "id": "fb70de17c297a73e9ed7",
-      "section": "immigration",
-      "title": "Preparing for the H-1B Cap: April 1st Filings - Legal 500",
-      "excerpt": "Preparing for the H-1B Cap: April 1st Filings Legal 500",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHlvcEUyekVzSFU2RUJyMHRCOUpPZVRHZmRQZnhLOTdfcUhrTXFPT3dDVkhDUmU2cnJxazhmRlpFaDlfdWNVYXVyTGpDVjZla0I2ZkRyY2lIcXBJR3pTQVB5RjM0dFJxbjNRa1Brb3F3U0s0WHFsWl82bjFUTWM4dmdZVG9WWXAwVXFIVDJ5MW9Yakk1clpaUndNSTJJR01Lc3FaNXFXQlNSdl9T?oc=5",
-      "publishedAt": "2027-01-01T09:31:36Z",
-      "officialSource": false
-    },
-    {
-      "id": "9d1e9da4fdcd995167cc",
-      "section": "football",
-      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
-      "excerpt": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T08:50:27Z",
-      "officialSource": false
-    },
-    {
-      "id": "dc3380d9f2e0a74cf044",
-      "section": "football",
-      "title": "The key player who never gets Wrexham headlines",
-      "excerpt": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T08:25:39Z",
-      "officialSource": false
-    },
-    {
-      "id": "759557194f5026d313be",
-      "section": "world",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "excerpt": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T06:13:43Z",
-      "officialSource": false
-    },
-    {
-      "id": "15372f75db46864ebf1d",
-      "section": "world",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T04:10:27Z",
-      "officialSource": false
-    },
-    {
-      "id": "fcc0d6379d447071f268",
-      "section": "immigration",
-      "title": "HSI Criminal Arrests Top 59,000 in FY2026, DHS Says - immigration-analytics.com",
-      "excerpt": "HSI Criminal Arrests Top 59,000 in FY2026, DHS Says immigration-analytics.com",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4X3NPa0tBN0pucTdVVHVscm9qTGFYTWI4S3ZuZ1BpdWVwb2ExVjRHZ3NERkxfcmdEbDZvZ2tQaFNJQUttZldlMkdlMkZIVW1LdjlkVHJObFZWS25VSTRfcUhoV1Y4LVBwRjFEaGZyM0UzeWF6dFl1clp2RFE1UQ?oc=5",
-      "publishedAt": "2027-01-01T02:48:00Z",
-      "officialSource": false
-    },
-    {
       "id": "f07a8e33ca9e605fd6bb",
       "section": "us",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -481,16 +561,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T02:43:08Z",
-      "officialSource": false
-    },
-    {
-      "id": "f5c3bd0675389c9ed805",
-      "section": "world",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "excerpt": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T01:08:55Z",
       "officialSource": false
     },
     {
@@ -514,16 +584,6 @@
       "officialSource": false
     },
     {
-      "id": "3ca32e5e4dba41471e07",
-      "section": "immigration",
-      "title": "Is Japan's Student Visa System Becoming a Backdoor for Foreign Labour? - Newswav",
-      "excerpt": "Is Japan's Student Visa System Becoming a Backdoor for Foreign Labour? Newswav",
-      "source": "Google News (aggregator)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXRnMmNvQkU3UHRqSlFKbWhxUXcwVEVlc1R1ejJPeTBGWjltTXRzemxlVElReDRidTZ3SUNFUTAxbUhscnlfenN5S1VreEszR2x2R0FEZG5jam9sLUVLSm4tQkUtQVIybTItWUd6Z2tOM2NJZUZ5dmR6dWI1YTFZM3BmRjZXc2VVcERmLTIzNktweEtHWkU4dDFWNVM5bVY1Mk9icFlKbW9kaV9sWFlB?oc=5",
-      "publishedAt": "2026-12-31T23:30:14Z",
-      "officialSource": false
-    },
-    {
       "id": "3461cff3f5e5c4508760",
       "section": "us",
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -531,26 +591,6 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T21:12:28Z",
-      "officialSource": false
-    },
-    {
-      "id": "a7300c891dedfe89bbdc",
-      "section": "football",
-      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-      "excerpt": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T20:39:11Z",
-      "officialSource": false
-    },
-    {
-      "id": "381644c4819dbadb654c",
-      "section": "football",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "excerpt": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T20:03:49Z",
       "officialSource": false
     },
     {
@@ -621,46 +661,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T10:46:24Z",
-      "officialSource": false
-    },
-    {
-      "id": "e3a171d4ba9ee00cc5a0",
-      "section": "cricket",
-      "title": "Dropped spinner Lyon in Australia plans for India",
-      "excerpt": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T10:29:16Z",
-      "officialSource": false
-    },
-    {
-      "id": "d67f178c42aef0d961f6",
-      "section": "technology",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T07:20:23Z",
-      "officialSource": false
-    },
-    {
-      "id": "91861a93d36700b0ea7a",
-      "section": "cricket",
-      "title": "Tribe could have lost some sight in right eye without Christmas operation",
-      "excerpt": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:23:35Z",
-      "officialSource": false
-    },
-    {
-      "id": "2439b1307edcd9846891",
-      "section": "technology",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T01:52:39Z",
       "officialSource": false
     }
   ]
